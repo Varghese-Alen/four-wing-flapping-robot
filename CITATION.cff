@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Four-wing flapping robot: CAD, data and analysis code"
+type: software
+authors:
+  - family-names: Varghese
+    given-names: Alen Mammen
+    affiliation: "Saintgits College of Engineering (Autonomous), Kottayam, Kerala, India"
+    orcid: "https://orcid.org/0000-0002-5291-9022"
+repository-code: "https://github.com/Varghese-Alen/four-wing-flapping-robot"
+keywords:
+  - flapping flight
+  - resonance
+  - elastic energy storage
+  - Weis-Fogh number
+  - flapping-wing micro air vehicle
+version: "1.0.0"
+date-released: "2026-12-04"

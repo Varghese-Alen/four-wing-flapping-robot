@@ -51,3 +51,9 @@ I would qualify the bench in stages, measure the bars and fixture, establish sen
 Copyright © 2026 Alen Mammen Varghese. Original software: [MIT](LICENSES/MIT.txt). Hardware: [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt). Original documents, data and media: [CC-BY-4.0](LICENSES/CC-BY-4.0.txt). See [LICENSING.md](LICENSING.md) and [NOTICE.md](NOTICE.md) for the allocation and retained third party notices.
 
 [My portfolio](https://varghese-alen.github.io/)
+
+## Paper
+
+The folder `paper/` contains the code, data and figures for the manuscript
+"When is a single elastic element enough? A dimensionless bound on adjustable
+stiffness in resonant flapping flight". See `paper/README.md`.

@@ -1,0 +1,107 @@
+[
+  {
+    "test": "linkage_closure",
+    "value": 3.903127820947816e-18,
+    "limit": 1e-09,
+    "units": "m",
+    "passed": true
+  },
+  {
+    "test": "rocker_closure",
+    "value": 2.6020852139652106e-18,
+    "limit": 1e-09,
+    "units": "m",
+    "passed": true
+  },
+  {
+    "test": "J_versus_beta_finite_difference",
+    "value": 7.168571292126558e-11,
+    "limit": 1e-07,
+    "units": "rad/rad",
+    "passed": true
+  },
+  {
+    "test": "H_versus_J_finite_difference",
+    "value": 8.972533827034113e-11,
+    "limit": 1e-06,
+    "units": "rad/rad2",
+    "passed": true
+  },
+  {
+    "test": "48deg_full_stroke",
+    "value": 1.791557096453289e-06,
+    "limit": 0.001,
+    "units": "deg",
+    "passed": true
+  },
+  {
+    "test": "R_kinetic_energy_from_direct_COM_derivatives",
+    "value": 3.7131351307556247e-08,
+    "limit": 1e-06,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "R_inertial_virtual_work_direct_accelerations",
+    "value": 8.22476963172197e-08,
+    "limit": 1e-05,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "R_Mprime_energy_derivative",
+    "value": 8.649328886536914e-08,
+    "limit": 1e-05,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "L_kinetic_energy_from_direct_COM_derivatives",
+    "value": 3.713155925431739e-08,
+    "limit": 1e-06,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "L_inertial_virtual_work_direct_accelerations",
+    "value": 8.15280148629859e-08,
+    "limit": 1e-05,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "L_Mprime_energy_derivative",
+    "value": 8.649324517909082e-08,
+    "limit": 1e-05,
+    "units": "relative global max",
+    "passed": true
+  },
+  {
+    "test": "analytic_cylinder_parallel_axis_gear_reflection",
+    "value": 1.5832391537463553e-16,
+    "limit": 1e-10,
+    "units": "relative",
+    "passed": true
+  },
+  {
+    "test": "spring_potential_derivative",
+    "value": 2.8057504236622677e-12,
+    "limit": 1e-06,
+    "units": "Nm per spring",
+    "passed": true
+  },
+  {
+    "test": "mass_accounting_41_945526047931g",
+    "value": 3.979039320256561e-13,
+    "limit": 1e-09,
+    "units": "g",
+    "passed": true
+  },
+  {
+    "test": "allocated_tensor_positive_semidefinite",
+    "value": 0.0,
+    "limit": 1e-15,
+    "units": "kgm2",
+    "passed": true
+  }
+]

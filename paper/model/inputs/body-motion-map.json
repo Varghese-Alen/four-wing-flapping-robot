@@ -1,0 +1,7329 @@
+{
+  "reference": "frozen compact-aircraft.FCStd",
+  "phase_rad": 0.4048267357161711,
+  "mean_beta_rad": -2.366540495797631,
+  "units": "m,rad,kg",
+  "transform_convention": "global XY planar rotations about Z. Front/rear roots rotate by signed angle_multiplier*(beta-MEAN) from saved shape; drive rotates by angle_multiplier*(theta-PHASE). Coupler: mirror to right, subtract saved crank endpoint, rotate gamma-gamma0 then translate current crank endpoint, mirror back. Fixed bodies unchanged. Bar deformation not supplied.",
+  "bodies": {
+    "R___Coupler_7_5mm": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02181868821792675,
+        -0.00407922538584926,
+        0.009350000000000004
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Rocker_coupler_pin": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.022142461850245803,
+        -0.005799013348074525,
+        0.009896766348832011
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Oblique_carrier_pivot_pin": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0045000000000000005,
+        0.006999999999999999,
+        -0.004000000000000001
+      ],
+      "animation": "fixed"
+    },
+    "L___Coupler_7_5mm": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02181868821792675,
+        -0.0040792253858492585,
+        0.00935
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Rocker_coupler_pin": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.02214246185024581,
+        -0.005799013348074526,
+        0.009896766348832011
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Oblique_carrier_pivot_pin": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0045000000000000005,
+        0.007000000000000001,
+        -0.004000000000000001
+      ],
+      "animation": "fixed"
+    },
+    "Left_D1302_servo_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008199999999999995,
+        0.02444312343872887,
+        -0.0013453420582232004
+      ],
+      "animation": "fixed"
+    },
+    "Right_D1302_servo_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999992,
+        0.024443123438728863,
+        -0.0013453420582232002
+      ],
+      "animation": "fixed"
+    },
+    "L_Servo_output_horn": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011377843475211593,
+        0.027722601086975038,
+        0.00761913694394548
+      ],
+      "animation": "fixed"
+    },
+    "L_Carrier_control_pushrod": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015599999999999996,
+        0.01750000000000001,
+        0.010499999999999999
+      ],
+      "animation": "fixed"
+    },
+    "R_Servo_output_horn": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.011377844155093532,
+        0.027722600938798917,
+        0.0076191369106490886
+      ],
+      "animation": "fixed"
+    },
+    "R_Carrier_control_pushrod": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015599999999999998,
+        0.0175,
+        0.010499999999999999
+      ],
+      "animation": "fixed"
+    },
+    "R___Front_integral_root_gear_shaft_and_arms": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.024940118117107023,
+        -0.0036508450802618833,
+        0.006018062032050449
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Front_formed_torsion_bar_0_70mm": {
+      "classification": "distributedapproximation",
+      "phase": "formed_elastic_wire_NOT_rigid",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.025399550423193726,
+        -0.003230680544385727,
+        0.03550000000000002
+      ],
+      "animation": "omit_deformation_hold_saved_outline_label"
+    },
+    "R___Front_lower_hook_cap": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.029037948094445702,
+        -0.005331310419301963,
+        0.011327902497679423
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Front_upper_keyed_hook_cradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.028926606276493263,
+        -0.005267027190735059,
+        0.059486116926552375
+      ],
+      "animation": "fixed"
+    },
+    "R___Front_upper_hook_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.029037948094445702,
+        -0.005331310419301962,
+        0.060527902497679434
+      ],
+      "animation": "fixed"
+    },
+    "R___Front_upper_cap_nut_M0_8_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.030022947341949744,
+        -0.005900000000000001,
+        0.058200000000000016
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_integral_root_gear_shaft_and_arms": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.025414981558487308,
+        0.0032395897205302064,
+        0.004876569805631593
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Rear_formed_torsion_bar_0_70mm": {
+      "classification": "distributedapproximation",
+      "phase": "formed_elastic_wire_NOT_rigid",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.025399550423193744,
+        0.003230680544385634,
+        0.035500000000000004
+      ],
+      "animation": "omit_deformation_hold_saved_outline_label"
+    },
+    "R___Rear_lower_hook_cap": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.029037948094445702,
+        0.005331310419301961,
+        0.01132790249767942
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Rear_upper_keyed_hook_cradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.028926606276493263,
+        0.005267027190735059,
+        0.05948611692655237
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_upper_hook_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.029037948094445685,
+        0.005331310419301958,
+        0.0605279024976794
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_upper_cap_nut_M0_8_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.030022947341949748,
+        0.0059,
+        0.05820000000000001
+      ],
+      "animation": "fixed"
+    },
+    "R___Upper_torsion_reaction_bridge": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.026725674387556454,
+        -0.0014239251345711656,
+        0.058900056439522834
+      ],
+      "animation": "fixed"
+    },
+    "R___Tower_tube_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01998833569485788,
+        -0.011000532157561138,
+        0.031926374957445054
+      ],
+      "animation": "fixed"
+    },
+    "R___Tower_tube_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01998739829925897,
+        0.007997304849533333,
+        0.03188665461059219
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_integral_root_gear_shaft_and_arms": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.024940117987186785,
+        -0.003650846650290449,
+        0.00601805412323762
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Front_formed_torsion_bar_0_70mm": {
+      "classification": "distributedapproximation",
+      "phase": "formed_elastic_wire_NOT_rigid",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.025399550423193726,
+        -0.003230680544385727,
+        0.03550000000000002
+      ],
+      "animation": "omit_deformation_hold_saved_outline_label"
+    },
+    "L___Front_lower_hook_cap": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.029037948094445695,
+        -0.005331310419301961,
+        0.011327902497679421
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Front_upper_keyed_hook_cradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02892660627649328,
+        -0.005267027190735062,
+        0.059486116926552375
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_upper_hook_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.029037948094445726,
+        -0.005331310419301964,
+        0.060527902497679434
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_upper_cap_nut_M0_8_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.030022947341949765,
+        -0.0059,
+        0.05820000000000001
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_integral_root_gear_shaft_and_arms": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.025414981540420534,
+        0.003239589708745187,
+        0.004876569763099297
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Rear_formed_torsion_bar_0_70mm": {
+      "classification": "distributedapproximation",
+      "phase": "formed_elastic_wire_NOT_rigid",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.025399550423191655,
+        0.003230680544385883,
+        0.03550000000000001
+      ],
+      "animation": "omit_deformation_hold_saved_outline_label"
+    },
+    "L___Rear_lower_hook_cap": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.029037948094445706,
+        0.005331310419301961,
+        0.011327902497679423
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Rear_upper_keyed_hook_cradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.028926606276493284,
+        0.0052670271907350645,
+        0.059486116926552375
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_upper_hook_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.029037948094445716,
+        0.005331310419301962,
+        0.06052790249767941
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_upper_cap_nut_M0_8_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.03002294734194977,
+        0.005900000000000001,
+        0.058199999999999995
+      ],
+      "animation": "fixed"
+    },
+    "L___Upper_torsion_reaction_bridge": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02672567439002368,
+        -0.0014239251379757685,
+        0.05890005643962585
+      ],
+      "animation": "fixed"
+    },
+    "L___Tower_tube_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019988334931608318,
+        -0.011000531572153633,
+        0.03192631719010171
+      ],
+      "animation": "fixed"
+    },
+    "L___Tower_tube_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019987396211708166,
+        0.007997303802872799,
+        0.031886652728582605
+      ],
+      "animation": "fixed"
+    },
+    "R___Front_inner_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02426230270220124,
+        -0.0029999999999999996,
+        0.007653056364451047
+      ],
+      "animation": "fixed"
+    },
+    "R___Front_outer_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.025737697297798748,
+        -0.0030000000000000005,
+        0.007653056364451049
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_inner_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.024308563482468203,
+        0.0030000000000000005,
+        0.007762786468156225
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_outer_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.025691436517531807,
+        0.0030000000000000005,
+        0.007762786468156229
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_screw_M0_8_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.023699999999999995,
+        -0.0097,
+        0.0060935996919716075
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_nut_M0_8_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0237,
+        -0.009700000000000002,
+        0.004000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_screw_M0_8_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.023699999999999995,
+        0.0097,
+        0.006093599691971601
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_nut_M0_8_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.023699999999999992,
+        0.009699999999999999,
+        0.004
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_screw_M0_8_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.029200000000000007,
+        -0.0084,
+        0.006668160393555993
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_nut_M0_8_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0292,
+        -0.0084,
+        0.005200000000000001
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_screw_M0_8_4": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.029200000000000007,
+        0.008399999999999996,
+        0.006668160393555995
+      ],
+      "animation": "fixed"
+    },
+    "R___Bearing_plate_nut_M0_8_4": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.029199999999999993,
+        0.0084,
+        0.005200000000000001
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_inner_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.024262302702201248,
+        -0.003,
+        0.00765305636445105
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_outer_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.025737697297798748,
+        -0.003000000000000001,
+        0.007653056364451054
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_inner_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0243085634824682,
+        0.003000000000000001,
+        0.007762786468156226
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_outer_split_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.025691436517531807,
+        0.0030000000000000005,
+        0.007762786468156231
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_screw_M0_8_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0237,
+        -0.009700000000000002,
+        0.006093599691971609
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_nut_M0_8_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0237,
+        -0.0097,
+        0.004000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_screw_M0_8_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0237,
+        0.0097,
+        0.006093599691971602
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_nut_M0_8_2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0237,
+        0.0097,
+        0.004000000000000001
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_screw_M0_8_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.029200000000000004,
+        -0.0084,
+        0.00666816039355599
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_nut_M0_8_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.029199999999999997,
+        -0.008400000000000001,
+        0.005200000000000001
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_screw_M0_8_4": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.029200000000000004,
+        0.008400000000000001,
+        0.006668160393555997
+      ],
+      "animation": "fixed"
+    },
+    "L___Bearing_plate_nut_M0_8_4": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0292,
+        0.008400000000000003,
+        0.005200000000000001
+      ],
+      "animation": "fixed"
+    },
+    "R___Crank_journal_retainer_M0_6": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.021494914585607698,
+        -0.002359437423623996,
+        0.009847681538963966
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Rocker_retaining_round_nut_M0_8": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.0221424618502458,
+        -0.005799013348074526,
+        0.0115949155690345
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Coupler_crank_bearing_sleeve": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021494914585607698,
+        -0.0023594374236239955,
+        0.00935
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Coupler_rocker_bearing_sleeve": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.022142461850245806,
+        -0.005799013348074527,
+        0.00935
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Crank_journal_retainer_M0_6": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.021494914585607695,
+        -0.0023594374236239955,
+        0.009847681538963962
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Rocker_retaining_round_nut_M0_8": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.022142461850245803,
+        -0.005799013348074525,
+        0.011594915569034499
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Coupler_crank_bearing_sleeve": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0214949145856077,
+        -0.002359437423623997,
+        0.009349999999999997
+      ],
+      "animation": "rigid_transform"
+    },
+    "L___Coupler_rocker_bearing_sleeve": {
+      "classification": "modeledmovingrigid",
+      "phase": "coupler_linkage_solved_pose_not_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.022142461850245806,
+        -0.005799013348074526,
+        0.009349999999999997
+      ],
+      "animation": "rigid_transform"
+    },
+    "R___Front_keyed_lower_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02504604542408764,
+        -0.0029999999999999975,
+        0.00217604426770464
+      ],
+      "animation": "fixed"
+    },
+    "R___Rear_keyed_lower_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02504688834543638,
+        0.003,
+        0.002178277239466019
+      ],
+      "animation": "fixed"
+    },
+    "L___Front_keyed_lower_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.025046045424087646,
+        -0.002999999999999999,
+        0.00217604426770464
+      ],
+      "animation": "fixed"
+    },
+    "L___Rear_keyed_lower_root_bushing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02504688834543639,
+        0.003000000000000001,
+        0.0021782772394660197
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Round_bore_bonded_10T_pinion_proposal": {
+      "classification": "modeledmovingrigid",
+      "phase": "input_motor_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 20,
+      "saved_COM_m": [
+        0.009000000007000448,
+        -0.0029999999999999983,
+        -0.004368608742952427
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Integral_10T_compound_pinion_shaft_and_DD_boss": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -5,
+      "saved_COM_m": [
+        0.014000000005408983,
+        -0.002999999999999999,
+        -0.0008302991209387498
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___40T_POM_full_web_DD_wheel": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -5,
+      "saved_COM_m": [
+        0.013999999999953246,
+        -0.0029999999999999975,
+        -0.00420387735246112
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Integral_crank_with_1p6_output_tube_and_DD_boss": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.02013200841204452,
+        -0.0029434351304505027,
+        0.0016081477034201115
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___50T_steel_annular_web_DD_wheel": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.019999999998961997,
+        -0.0030000000000000027,
+        -0.0016933522432503315
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Recessed_output_capture_ring": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.019999999999999993,
+        -0.0029999999999999996,
+        -0.002074999999999999
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Output_M0_6_screw__1_3": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.01869999999999999,
+        -0.0029999999999999996,
+        -0.0018855827021141474
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Output_M0_6_screw_1_3": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.021299999999999993,
+        -0.0029999999999999996,
+        -0.0018855827021141477
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Inboard_carrier_with_cage_and_motor_mating_pads": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014012035375335278,
+        -0.0004071868801668211,
+        0.0006539734645812675
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Compound_upper_C_retaining_clip": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -5,
+      "saved_COM_m": [
+        0.014,
+        -0.0028719529093869864,
+        0.006745
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_R___Compound_lower_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01399999999999999,
+        -0.003,
+        -0.005432910930274317
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_lower_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019999999999999987,
+        -0.0029999999999999988,
+        -0.005421600558523757
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Compound_upper_carbon_bearing_adapter": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01399999999999999,
+        -0.0029999999999999996,
+        0.0058051304898665435
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Compound_upper_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01399999999999999,
+        -0.003,
+        0.005825
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_front_split_carbon_bearing_carrier": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02000000000000001,
+        -0.004752386346155539,
+        0.007127722557132821
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_front_split_bronze_upper_bearing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019999999999999993,
+        -0.00359317104592792,
+        0.0070000000000000106
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_rear_split_carbon_bearing_carrier": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.020000000000000007,
+        -0.001247613653844462,
+        0.007127722557132822
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_rear_split_bronze_upper_bearing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019999999999999997,
+        -0.0024068289540720776,
+        0.0069999999999999975
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_locating_screw__1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019,
+        -0.005999999999999999,
+        0.0067978375284362055
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_nut__1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019000000000000003,
+        -0.006,
+        0.005300000000000003
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_locating_screw__1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019,
+        -2.987798694958913e-20,
+        0.006797837528436205
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_nut__1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.018999999999999996,
+        2.057509304345895e-19,
+        0.0053
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_locating_screw_1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021000000000000015,
+        -0.006,
+        0.006808519228988296
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_nut_1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021000000000000005,
+        -0.006,
+        0.005300000000000003
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_locating_screw_1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021000000000000015,
+        3.810421678457723e-20,
+        0.006808519228988296
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Output_carrier_M0_8_nut_1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021,
+        2.057509304345895e-19,
+        0.0053
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Closed_lower_root_bearing_U_frame": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02724420922054685,
+        -2.378620166783192e-06,
+        0.003047731396733407
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Inner_removable_root_cage_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.023845689082788998,
+        -2.4872835243090444e-18,
+        0.007214944691783419
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Outer_removable_root_cage_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02848814544275452,
+        -0.0008075826099538702,
+        0.0069380154088336645
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Cage_shoulder_closure__1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0217,
+        -0.0097,
+        0.005678476153705151
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Cage_closure_nut__1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0217,
+        -0.009700000000000002,
+        0.004000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Cage_shoulder_closure_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021700000000000004,
+        0.0097,
+        0.005678476153705147
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Cage_closure_nut_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.021700000000000004,
+        0.009700000000000002,
+        0.004000000000000001
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Pinion_retaining_bond_annulus": {
+      "classification": "modeledmovingrigid",
+      "phase": "input_motor_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 20,
+      "saved_COM_m": [
+        0.008999999999999972,
+        -0.0030000000000000126,
+        -0.004549999999999984
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Round_bore_bonded_10T_pinion_proposal": {
+      "classification": "modeledmovingrigid",
+      "phase": "input_motor_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -20,
+      "saved_COM_m": [
+        -0.009000000007000446,
+        -0.003000000000000003,
+        -0.004368608742952429
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Integral_10T_compound_pinion_shaft_and_DD_boss": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 5,
+      "saved_COM_m": [
+        -0.01400000000540899,
+        -0.003,
+        -0.0008302991209387501
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___40T_POM_full_web_DD_wheel": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 5,
+      "saved_COM_m": [
+        -0.013999999999953279,
+        -0.002999999999999998,
+        -0.0042038773524611245
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Integral_crank_with_1p6_output_tube_and_DD_boss": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.020132008412044516,
+        -0.0029434351304505036,
+        0.0016081477034201107
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___50T_steel_annular_web_DD_wheel": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.019999999998961997,
+        -0.003000000000000012,
+        -0.0016933522432503309
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Recessed_output_capture_ring": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.020000000000000007,
+        -0.003,
+        -0.0020750000000000005
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Output_M0_6_screw__1_3": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.018699999999999994,
+        -0.002999999999999999,
+        -0.001885582702114147
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Output_M0_6_screw_1_3": {
+      "classification": "modeledmovingrigid",
+      "phase": "output_crank_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.02,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.021299999999999996,
+        -0.002999999999999999,
+        -0.0018855827021141472
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Inboard_carrier_with_cage_and_motor_mating_pads": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014012035375335267,
+        -0.00040718688016683625,
+        0.0006539734645812522
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Compound_upper_C_retaining_clip": {
+      "classification": "modeledmovingrigid",
+      "phase": "compound_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.014,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 5,
+      "saved_COM_m": [
+        -0.014,
+        -0.0028719529093869864,
+        0.006744999999999998
+      ],
+      "animation": "rigid_transform"
+    },
+    "IC1_L___Compound_lower_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013999999999999986,
+        -0.0030000000000000005,
+        -0.005432910930274316
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_lower_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019999999999999983,
+        -0.0029999999999999988,
+        -0.005421600558523758
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Compound_upper_carbon_bearing_adapter": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01399999999999999,
+        -0.003,
+        0.005805130489866545
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Compound_upper_keyed_bronze_insert": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013999999999999988,
+        -0.003,
+        0.005825
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_front_split_carbon_bearing_carrier": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02,
+        -0.004752386346155537,
+        0.007127722557132822
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_front_split_bronze_upper_bearing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019999999999999987,
+        -0.0035931710459279195,
+        0.007000000000000009
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_rear_split_carbon_bearing_carrier": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.020000000000000004,
+        -0.0012476136538444624,
+        0.00712772255713282
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_rear_split_bronze_upper_bearing": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019999999999999997,
+        -0.002406828954072079,
+        0.0069999999999999975
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_locating_screw__1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019,
+        -0.006,
+        0.006797837528436203
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_nut__1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019000000000000003,
+        -0.006,
+        0.005300000000000001
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_locating_screw__1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019,
+        -2.482883824286603e-20,
+        0.006797837528436206
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_nut__1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019000000000000003,
+        1.8471856000539184e-19,
+        0.0053
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_locating_screw_1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02100000000000001,
+        -0.006,
+        0.006808519228988294
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_nut_1__3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.021,
+        -0.006,
+        0.005300000000000001
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_locating_screw_1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02100000000000001,
+        1.0815607838485761e-19,
+        0.006808519228988294
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Output_carrier_M0_8_nut_1_3": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.021000000000000008,
+        1.8471856000539184e-19,
+        0.0053
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Closed_lower_root_bearing_U_frame": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.027244209220546833,
+        -2.3786201667842e-06,
+        0.0030477313967334054
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Inner_removable_root_cage_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.023845689082788998,
+        -2.4872835243090444e-18,
+        0.007214944691783419
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Outer_removable_root_cage_cap": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02848814544275452,
+        -0.0008075826099538707,
+        0.0069380154088336645
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Cage_shoulder_closure__1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0217,
+        -0.009699999999999999,
+        0.005678476153705152
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Cage_closure_nut__1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0217,
+        -0.009699999999999999,
+        0.004000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Cage_shoulder_closure_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.021700000000000004,
+        0.009699999999999999,
+        0.005678476153705147
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Cage_closure_nut_1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0217,
+        0.0097,
+        0.004000000000000001
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Pinion_retaining_bond_annulus": {
+      "classification": "modeledmovingrigid",
+      "phase": "input_motor_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -20,
+      "saved_COM_m": [
+        -0.008999999999999979,
+        -0.003000000000000004,
+        -0.0045499999999999855
+      ],
+      "animation": "rigid_transform"
+    },
+    "E1_MotorShaftL": {
+      "classification": "OEM-included",
+      "phase": "input_motor_rotor",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": [
+        -0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -20,
+      "saved_COM_m": [
+        -0.009000000000000001,
+        -0.003,
+        -0.007763430504945341
+      ],
+      "animation": "rigid_transform_OEM_no_added_mass"
+    },
+    "E1_MotorCradleL": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008999999999999998,
+        -0.003000000000000025,
+        -0.011746892957059952
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewL0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000001,
+        -0.0063,
+        -0.013931054368932036
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewL1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.006142116167511352,
+        -0.0013500000000000003,
+        -0.01393105436893204
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewL2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011857883832488649,
+        -0.0013500000000000003,
+        -0.013931054368932041
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Captive_yoke_nut_outer": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000001,
+        0.0035999999999999995,
+        -0.0052
+      ],
+      "animation": "fixed"
+    },
+    "E1_YokeBoltLm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000003,
+        0.0036000000000000003,
+        -0.006645659416675512
+      ],
+      "animation": "fixed"
+    },
+    "IC1_L___Captive_yoke_nut_inner": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000001,
+        -0.0096,
+        -0.005200000000000001
+      ],
+      "animation": "fixed"
+    },
+    "E1_YokeBoltL1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000005,
+        -0.009600000000000001,
+        -0.0066456594166755135
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorShaftR": {
+      "classification": "OEM-included",
+      "phase": "input_motor_rotor",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": [
+        0.009,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 20,
+      "saved_COM_m": [
+        0.009000000000000001,
+        -0.003,
+        -0.007763430504945341
+      ],
+      "animation": "rigid_transform_OEM_no_added_mass"
+    },
+    "E1_MotorCradleR": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008999999999999998,
+        -0.003000000000000025,
+        -0.011746892957059952
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewR0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000001,
+        -0.006299999999999999,
+        -0.01393105436893204
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewR1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01185788383248865,
+        -0.0013500000000000003,
+        -0.013931054368932041
+      ],
+      "animation": "fixed"
+    },
+    "E1_MotorScrewR2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.006142116167511354,
+        -0.0013500000000000003,
+        -0.013931054368932041
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Captive_yoke_nut_inner": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000003,
+        -0.009599999999999997,
+        -0.0052
+      ],
+      "animation": "fixed"
+    },
+    "E1_YokeBoltRm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000003,
+        0.0036000000000000003,
+        -0.006645659416675512
+      ],
+      "animation": "fixed"
+    },
+    "IC1_R___Captive_yoke_nut_outer": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000003,
+        0.0036,
+        -0.0052000000000000015
+      ],
+      "animation": "fixed"
+    },
+    "E1_YokeBoltR1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000005,
+        -0.009600000000000001,
+        -0.0066456594166755135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_MountBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0082,
+        0.015900000000000004,
+        0.00048677782086079875
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_MountNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999999,
+        0.0159,
+        -0.0008499999999999998
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_MountBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0082,
+        0.0329,
+        0.00048677782086079864
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_MountNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999999,
+        0.0329,
+        -0.0008499999999999998
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_ClampBolt": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.00788212841253792,
+        0.0255,
+        0.0078
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_ClampNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010125,
+        0.025500000000000002,
+        0.0078
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornBall": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.019200000000000002,
+        0.028,
+        0.00960426527143021
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornBallNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0192,
+        0.028,
+        0.006449999999999999
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierBall": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.011999999999999999,
+        0.007000000000000001,
+        0.009705347091932458
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierBallNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012,
+        0.007,
+        0.0070999999999999995
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketN1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01987208004602713,
+        0.027640313047700066,
+        0.010725718164571236
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketP1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.018448608352111817,
+        0.028128361498662765,
+        0.010725717881002805
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01838943404413588,
+        0.02653362261343913,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02032027027027027,
+        0.025871621621621623,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01838943404413588,
+        0.02653362261343913,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_HornSocketNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.02032027027027027,
+        0.025871621621621623,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketN1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.011327298799024943,
+        0.007364987868603837,
+        0.01078618932948204
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketP1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01275513611241696,
+        0.006875445200410656,
+        0.0107861892057959
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012810565955864122,
+        0.008466377386560874,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01087972972972973,
+        0.00912837837837838,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012810565955864122,
+        0.008466377386560874,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_R_CarrierSocketNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01087972972972973,
+        0.00912837837837838,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_MountBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008199999999999999,
+        0.015900000000000004,
+        0.00048677782086079907
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_MountNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008200000000000002,
+        0.0159,
+        -0.0008499999999999998
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_MountBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008199999999999999,
+        0.0329,
+        0.000486777820860799
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_MountNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008199999999999995,
+        0.0329,
+        -0.00085
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_ClampBolt": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.007882128412537917,
+        0.025500000000000005,
+        0.007800000000000001
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_ClampNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010125000000000002,
+        0.025500000000000002,
+        0.007800000000000003
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornBall": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0192,
+        0.028000000000000004,
+        0.00960426527143021
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornBallNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.019200000000000005,
+        0.028000000000000004,
+        0.00645
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierBall": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011999999999999997,
+        0.007,
+        0.009705347091932456
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierBallNut": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012,
+        0.007,
+        0.0070999999999999995
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketN1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01987208004602714,
+        0.02764031304770006,
+        0.010725718164571236
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketP1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.018448608352111824,
+        0.028128361498662754,
+        0.010725717881002805
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01838943404413588,
+        0.02653362261343912,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.02032027027027028,
+        0.025871621621621616,
+        0.01135000000000001
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01838943404413588,
+        0.02653362261343912,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_HornSocketNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.020320270270270287,
+        0.025871621621621616,
+        0.00965000000000001
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketN1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011327298655587997,
+        0.007364989514128038,
+        0.010786189251841428
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketP1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012755135289440394,
+        0.006875444875785238,
+        0.010786189345284013
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketBolt0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012810565955864118,
+        0.008466377386560867,
+        0.01135
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketNut0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010879729729729727,
+        0.00912837837837838,
+        0.011349999999999994
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketBolt1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01281056595586412,
+        0.008466377386560867,
+        0.00965
+      ],
+      "animation": "fixed"
+    },
+    "SI1_L_CarrierSocketNut1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010879729729729733,
+        0.009128378378378382,
+        0.009649999999999995
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_Sideplate": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01654999999999998,
+        0.023499999999999997,
+        -0.04016653996929102
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_Sideplate": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01655000000000002,
+        0.023499999999999983,
+        -0.040166539969291024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_Front_Crossbeam": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -5.1691880686069e-19,
+        0.01104607527411245,
+        -0.01199999999999996
+      ],
+      "animation": "fixed"
+    },
+    "WM1_Rear_Crossbeam": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        2.823008154692581e-19,
+        0.035953897054145444,
+        -0.011999999999999992
+      ],
+      "animation": "fixed"
+    },
+    "WM1_Depth_Crossbeam": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.5666672077511052e-19,
+        0.011049999999999978,
+        -0.023999999999999938
+      ],
+      "animation": "fixed"
+    },
+    "WM1_AIOShelf": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -6.433506484114953e-18,
+        0.00915520288673652,
+        -0.036924999999999986
+      ],
+      "animation": "fixed"
+    },
+    "WM1_TrayFloor": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.8359156787421274e-19,
+        0.003,
+        -0.0726
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_TrayWeb": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015450000000000005,
+        0.00299396937355571,
+        -0.055176721874490096
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_TrayWeb": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015450000000000005,
+        0.00299396937355571,
+        -0.055176721874490096
+      ],
+      "animation": "fixed"
+    },
+    "WM1_TrayLiner": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -2.168404344970978e-20,
+        9.031576192387058e-20,
+        -0.0721
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_BatteryLip": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0111,
+        1.3010426069826042e-20,
+        -0.07100000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_BatteryLip": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0111,
+        1.3010426069826042e-20,
+        -0.07100000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegShelf": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0,
+        0.028000000000000004,
+        -0.03769778333392226
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegLiner": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.2146721389034263e-19,
+        0.028,
+        -0.037099999999999994
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_GroundFork": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.004017476259498472,
+        0.012158982728157797,
+        -0.012151342022416639
+      ],
+      "animation": "fixed"
+    },
+    "PC35_R_PinEndCover0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.002570942695742267,
+        0.007,
+        -0.0006587747383137515
+      ],
+      "animation": "fixed"
+    },
+    "PC35_R_PinCoverBond0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0026625,
+        0.006999999999999998,
+        -0.0008173566410921883
+      ],
+      "animation": "fixed"
+    },
+    "PC35_R_PinEndCover1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.006429057304257733,
+        0.007,
+        -0.007341225261686248
+      ],
+      "animation": "fixed"
+    },
+    "PC35_R_PinCoverBond1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0063375,
+        0.007,
+        -0.007182643358907812
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_GroundFork": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.004017475971594598,
+        0.012158982723434103,
+        -0.012151342037397289
+      ],
+      "animation": "fixed"
+    },
+    "PC35_L_PinEndCover0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.002570942695742267,
+        0.007,
+        -0.0006587747383137516
+      ],
+      "animation": "fixed"
+    },
+    "PC35_L_PinCoverBond0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0026625,
+        0.006999999999999999,
+        -0.0008173566410921884
+      ],
+      "animation": "fixed"
+    },
+    "PC35_L_PinEndCover1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.006429057304257733,
+        0.007000000000000001,
+        -0.00734122526168625
+      ],
+      "animation": "fixed"
+    },
+    "PC35_L_PinCoverBond1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.006337500000000001,
+        0.007,
+        -0.00718264335890781
+      ],
+      "animation": "fixed"
+    },
+    "E1_AIO": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -8.833653917622899e-19,
+        0.0029999999999999996,
+        -0.032600000000000004
+      ],
+      "animation": "fixed"
+    },
+    "E1_Population": {
+      "classification": "OEM-included",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        4.787836793695989e-20,
+        0.0030000000000000005,
+        -0.0315
+      ],
+      "animation": "fixed"
+    },
+    "_1S180mAh_battery_reserved_envelope": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -1.850371707708594e-20,
+        2.0506283860320348e-20,
+        -0.0555
+      ],
+      "animation": "fixed"
+    },
+    "E1_Regulator": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.0108078789598199e-19,
+        0.028,
+        -0.035730000000000005
+      ],
+      "animation": "fixed"
+    },
+    "E1_Antenna": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0030000000000001753,
+        -0.02035841377440847,
+        -0.02602308673214129
+      ],
+      "animation": "fixed"
+    },
+    "E1_BT2": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        2.6367796834847474e-20,
+        0.01,
+        -0.04449999999999999
+      ],
+      "animation": "fixed"
+    },
+    "E1_BatteryMate": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.676899360110914e-20,
+        0.004500000000000001,
+        -0.04
+      ],
+      "animation": "fixed"
+    },
+    "E1_SpacerLF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013000000000000003,
+        -0.01,
+        -0.034167978042086
+      ],
+      "animation": "fixed"
+    },
+    "E1_FastenerLF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013000000000000003,
+        -0.010000000000000004,
+        -0.03398944866920153
+      ],
+      "animation": "fixed"
+    },
+    "E1_NutLF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012999999999999998,
+        -0.01,
+        -0.037899999999999975
+      ],
+      "animation": "fixed"
+    },
+    "E1_SpacerLA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012999999999999996,
+        0.016,
+        -0.03416797804208599
+      ],
+      "animation": "fixed"
+    },
+    "E1_FastenerLA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012999999999999998,
+        0.016,
+        -0.033989448669201526
+      ],
+      "animation": "fixed"
+    },
+    "E1_NutLA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013000000000000001,
+        0.016,
+        -0.03789999999999999
+      ],
+      "animation": "fixed"
+    },
+    "E1_SpacerRF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012999999999999996,
+        -0.01,
+        -0.034167978042086
+      ],
+      "animation": "fixed"
+    },
+    "E1_FastenerRF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013000000000000003,
+        -0.010000000000000004,
+        -0.03398944866920153
+      ],
+      "animation": "fixed"
+    },
+    "E1_NutRF": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013000000000000001,
+        -0.01,
+        -0.037899999999999975
+      ],
+      "animation": "fixed"
+    },
+    "E1_SpacerRA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012999999999999998,
+        0.016,
+        -0.034167978042086
+      ],
+      "animation": "fixed"
+    },
+    "E1_FastenerRA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013000000000000003,
+        0.016,
+        -0.033989448669201526
+      ],
+      "animation": "fixed"
+    },
+    "E1_NutRA": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013000000000000003,
+        0.016,
+        -0.03789999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FrontButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.011050000000000003,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FrontLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01447966670901894,
+        0.01312459236200801,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FrontLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.01315,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FrontLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475000000000002,
+        0.011625,
+        -0.011999999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FrontLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015050000000000001,
+        0.012574999999999992,
+        -0.011999999999999997
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FrontButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.011050000000000003,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FrontLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014479666709018938,
+        0.013124592362008011,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FrontLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.01315,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FrontLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475000000000002,
+        0.011625,
+        -0.011999999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FrontLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015049999999999985,
+        0.012574999999999994,
+        -0.011999999999999995
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_RearButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.035949999999999996,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_RearLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014479666709018938,
+        0.033875407637992,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_RearLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.033850000000000005,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_RearLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475000000000002,
+        0.03537500000000001,
+        -0.011999999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_RearLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01504999999999999,
+        0.034425000000000046,
+        -0.012000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_RearButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.035949999999999996,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_RearLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014479666709018941,
+        0.033875407637991996,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_RearLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.033850000000000005,
+        -0.012000000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_RearLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475000000000002,
+        0.03537500000000001,
+        -0.011999999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_RearLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015049999999999992,
+        0.03442499999999999,
+        -0.012000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_DepthButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.011050000000000003,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_DepthLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475,
+        0.01315,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_DepthLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975000000000003,
+        0.01315,
+        -0.024000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_DepthLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475000000000002,
+        0.011625,
+        -0.023999999999999997
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_DepthLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015050000000000001,
+        0.012574999999999994,
+        -0.023999999999999994
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_DepthButtFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.011050000000000003,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_DepthLap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475,
+        0.01315,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_DepthLapSideFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975000000000003,
+        0.01315,
+        -0.024000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_DepthLapBeamFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475000000000002,
+        0.011625,
+        -0.023999999999999997
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_DepthLace": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015049999999999996,
+        0.012575000000000003,
+        -0.024000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ForkFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0034999999999999996,
+        0.011625000000000002,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ForkLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0034999999999999996,
+        0.012325000000000013,
+        -0.012000000000000009
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ForkFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0034999999999999996,
+        0.011625000000000002,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ForkLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.003500000000000002,
+        0.012325000000000011,
+        -0.024000000000000025
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ForkFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0034999999999999996,
+        0.011625000000000002,
+        -0.012
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ForkLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0035000000000000005,
+        0.012325000000000003,
+        -0.012000000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ForkFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0034999999999999996,
+        0.011625000000000002,
+        -0.024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ForkLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.003500000000000002,
+        0.012325000000000001,
+        -0.024000000000000018
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_NutSeat0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01108492645251196,
+        0.014624672243135316,
+        -0.003617002236191439
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FlangeLid0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999999,
+        0.015412335000495207,
+        0.00014999999999999993
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999999,
+        0.015317709111069886,
+        -0.00047500000000000016
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010603643796924371,
+        0.01441324931578453,
+        -0.0011115854581160915
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatBeamFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01420714285714286,
+        0.012954621848739497,
+        -0.009975000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_NutSeat1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.011029221524846337,
+        0.03359638412972116,
+        -0.0036874778066261784
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_FlangeLid1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999999,
+        0.03338766499950478,
+        0.00014999999999999993
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008199999999999994,
+        0.033482290888930115,
+        -0.0004749999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010603643796924385,
+        0.03438675068421538,
+        -0.0011115854581160466
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatBeamFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014249999999999999,
+        0.034100000000000005,
+        -0.009975000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_NutSeat0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011084926452512082,
+        0.014624672243135165,
+        -0.0036170022361917335
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FlangeLid0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008200000000000002,
+        0.01541233500049521,
+        0.00014999999999999996
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0082,
+        0.015317709111069886,
+        -0.0004749999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010603643796924377,
+        0.014413249315784544,
+        -0.001111585458116089
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatBeamFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01420714285714286,
+        0.012954621848739497,
+        -0.009975000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_NutSeat1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01102922152484633,
+        0.03359638412972113,
+        -0.003687477806626179
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_FlangeLid1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008200000000000002,
+        0.033387664999504796,
+        0.00014999999999999996
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008200000000000004,
+        0.033482290888930115,
+        -0.00047500000000000016
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01060364379692439,
+        0.03438675068421542,
+        -0.0011115854581160694
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatBeamFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014249999999999999,
+        0.034100000000000005,
+        -0.009975000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfLedge0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475,
+        0.012,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475000000000002,
+        0.012000000000000002,
+        -0.03767500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfSideFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975,
+        0.012000000000000002,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015049999999999992,
+        0.012,
+        -0.03869999999999998
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfLedge1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475,
+        0.035,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014475000000000002,
+        0.03500000000000001,
+        -0.03767500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfSideFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015975,
+        0.034999999999999996,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_ShelfLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015049999999999997,
+        0.03500000000000001,
+        -0.03870000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_HangerTopFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015450000000000004,
+        0.0030000000000000005,
+        -0.037675000000000014
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_HangerFloorFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01545,
+        0.0030000000000000005,
+        -0.0721
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_TrayGusset": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.01435,
+        0.011666666666666664,
+        -0.07046666666666666
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfLedge0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475,
+        0.012,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475000000000002,
+        0.012000000000000002,
+        -0.03767500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfSideFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975,
+        0.012000000000000002,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015049999999999977,
+        0.011999999999999978,
+        -0.03869999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfLedge1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475,
+        0.035,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014475000000000002,
+        0.03500000000000001,
+        -0.03767500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfSideFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015975,
+        0.034999999999999996,
+        -0.038700000000000005
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_ShelfLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015049999999999994,
+        0.03499999999999994,
+        -0.038699999999999984
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_HangerTopFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015450000000000004,
+        0.0030000000000000005,
+        -0.037675000000000014
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_HangerFloorFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01545,
+        0.0030000000000000005,
+        -0.0721
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_TrayGusset": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.01435,
+        0.011666666666666665,
+        -0.07046666666666668
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegBracket": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        7.703385466420898e-21,
+        0.01855199505441589,
+        -0.038261991691358424
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegBracketFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -3.776434533376414e-20,
+        0.017625000000000005,
+        -0.03720500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegFloorFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        2.7965315481743576e-19,
+        0.019500000000000003,
+        -0.03822500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BatteryStrap0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -9.28814033673334e-18,
+        4.3912767394753045e-18,
+        -0.047
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_BatteryPad0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010899999999999998,
+        1.3010426069826039e-20,
+        -0.04699999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_StrapAnchor0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012800000000000004,
+        8.006416042969881e-21,
+        -0.04700000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_StrapBacker0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0145,
+        0.003,
+        -0.047
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_BatteryPad0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010899999999999998,
+        1.3010426069826039e-20,
+        -0.04699999999999999
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_StrapAnchor0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012800000000000004,
+        8.006416042969881e-21,
+        -0.04700000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_StrapBacker0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0145,
+        0.003,
+        -0.047
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BatteryStrap1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -6.966105252550019e-18,
+        4.391276739475314e-18,
+        -0.064
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_BatteryPad1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010899999999999998,
+        1.3010426069826039e-20,
+        -0.064
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_StrapAnchor1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012800000000000004,
+        8.006416042969881e-21,
+        -0.06400000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_StrapBacker1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0145,
+        0.003,
+        -0.06400000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_BatteryPad1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010899999999999998,
+        1.3010426069826039e-20,
+        -0.064
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_StrapAnchor1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012800000000000004,
+        8.006416042969881e-21,
+        -0.06400000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_StrapBacker1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0145,
+        0.003,
+        -0.06400000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegStrap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -1.2173498077030246e-19,
+        0.027999999999999997,
+        -0.03609999999999997
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegTopPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.016676874565185e-20,
+        0.028,
+        -0.03423
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.007648385166751186,
+        -0.016380612311999613,
+        -0.02453213287017538
+      ],
+      "animation": "fixed"
+    },
+    "WM1_ServoR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.010885236785437265,
+        0.035707546014366875,
+        -0.030329219837703442
+      ],
+      "animation": "fixed"
+    },
+    "E1_ServoPlugR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005,
+        0.042,
+        -0.0325
+      ],
+      "animation": "fixed"
+    },
+    "WM1_ServoSignalR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012382950770187902,
+        0.03408262476164661,
+        -0.028587104219421386
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveR0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.00787,
+        -0.0029999999999999996,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveR1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.008434999999999998,
+        -0.003978608706276415,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveR2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009564999999999999,
+        -0.003978608706276415,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseReliefR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0059,
+        -0.012524999999999996,
+        -0.032600000000000004
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseReliefBondR": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0059,
+        -0.012025000000000003,
+        -0.03260000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.007648385166751186,
+        -0.016380612311999616,
+        -0.024532132870175374
+      ],
+      "animation": "fixed"
+    },
+    "WM1_ServoL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.010885236785437263,
+        0.035707546014366855,
+        -0.030329219837703442
+      ],
+      "animation": "fixed"
+    },
+    "E1_ServoPlugL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005,
+        0.042,
+        -0.0325
+      ],
+      "animation": "fixed"
+    },
+    "WM1_ServoSignalL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012382950770187893,
+        0.03408262476164659,
+        -0.028587104219421376
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveL0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.00787,
+        -0.003,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveL1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.008434999999999998,
+        -0.003978608706276415,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "PC35_PhaseSleeveL2": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009564999999999997,
+        -0.003978608706276415,
+        -0.01575
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseReliefL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0059,
+        -0.012525000000000001,
+        -0.03260000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PhaseReliefBondL": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005899999999999999,
+        -0.012024999999999997,
+        -0.032600000000000004
+      ],
+      "animation": "fixed"
+    },
+    "PC35_Bus0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        3.9898639947466936e-20,
+        0.036355,
+        -0.03509999999999999
+      ],
+      "animation": "fixed"
+    },
+    "PC35_Bus1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        3.9898639947466936e-20,
+        0.036355,
+        -0.03629999999999999
+      ],
+      "animation": "fixed"
+    },
+    "PC35_BusInsulation0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        3.2871740467532645e-17,
+        0.036604282084219626,
+        -0.03510000000000004
+      ],
+      "animation": "fixed"
+    },
+    "PC35_BusInsulation1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -1.0160285962734208e-16,
+        0.036604282084219605,
+        -0.036300000000000054
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegOutput": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0,
+        0.040265847178011197,
+        -0.03790188850674322
+      ],
+      "animation": "fixed"
+    },
+    "WM1_RegInput": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0033896356265597327,
+        0.01748246120160461,
+        -0.029487659321086403
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BatteryLead": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.007824157783552926,
+        0.017340821575646773,
+        -0.03678940253854432
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BatteryAdapter": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -8.029553524335502e-20,
+        0.012718084860468364,
+        -0.045441465248081785
+      ],
+      "animation": "fixed"
+    },
+    "WM1_PlugBridge": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.7535224332721042e-10,
+        0.042421392564926115,
+        -0.0384982500168596
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugCradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005000000000000004,
+        0.04068276944399153,
+        -0.033745719876080216
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.004999999999999999,
+        0.040475,
+        -0.032
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopShelf": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014400000000000003,
+        0.04154144203685748,
+        -0.04162231747032269
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopAnchor": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.015000000000000003,
+        0.03595,
+        -0.028
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugCradle": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005000000000000001,
+        0.040682769443991525,
+        -0.03374571987608021
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.004999999999999999,
+        0.040475,
+        -0.032
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopShelf": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014400000000000003,
+        0.04154144203685749,
+        -0.0416223174703227
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopAnchor": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.015000000000000003,
+        0.03595,
+        -0.028
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2Bracket": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -3.847078935600291e-19,
+        0.011041054777517205,
+        -0.04261540935613019
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2Film": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        1.1243578085034857e-21,
+        0.012550000000000002,
+        -0.04335000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_BridgeFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013375000000000001,
+        0.036525,
+        -0.0385
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopShelfFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014400000000000001,
+        0.036525,
+        -0.028900000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopComb0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012254896810236475,
+        0.03792230855861959,
+        -0.034500000000000024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopComb1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012254896810236475,
+        0.045222308558619605,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_BridgeFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013375000000000001,
+        0.036525,
+        -0.0385
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopShelfFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014400000000000001,
+        0.036525,
+        -0.028900000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopComb0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012254896810236475,
+        0.03792230855861959,
+        -0.034500000000000024
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopComb1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012254896810236475,
+        0.045222308558619605,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LipFootFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.011099999999999999,
+        1.3010426069825853e-19,
+        -0.07210000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugRearCap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005,
+        0.0439,
+        -0.032
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugCapFilms": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005,
+        0.04367499999999999,
+        -0.031999999999999994
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugLowerPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005,
+        0.04075,
+        -0.03502500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_PlugUpperPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.005,
+        0.04075,
+        -0.029974999999999998
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LipFootFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.011099999999999999,
+        1.3010426069825853e-19,
+        -0.07210000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugRearCap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005,
+        0.0439,
+        -0.032
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugCapFilms": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005,
+        0.04367499999999999,
+        -0.031999999999999994
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugLowerPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005,
+        0.04075,
+        -0.03502500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_PlugUpperPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.005,
+        0.04075,
+        -0.029974999999999998
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2TopCap": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        5.613757915314025e-21,
+        0.007825,
+        -0.041875
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2TopFilms": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0,
+        0.007824999999999997,
+        -0.04197500000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2LowerPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        3.2758394211528204e-20,
+        0.007850000000000001,
+        -0.047025
+      ],
+      "animation": "fixed"
+    },
+    "WM1_BT2UpperPad": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        2.3000574659158108e-20,
+        0.007850000000000001,
+        -0.04197500000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatPostLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014250000000000004,
+        0.0129,
+        -0.011450000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_SeatPostLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014250000000000002,
+        0.034100000000000005,
+        -0.01144999999999998
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatPostLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014250000000000004,
+        0.0129,
+        -0.011450000000000002
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_SeatPostLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014250000000000002,
+        0.034100000000000005,
+        -0.01144999999999998
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopLowerAnchor": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014999999999999998,
+        0.035949999999999996,
+        -0.053488839230174445
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopLowerFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.014400000000000003,
+        0.036525,
+        -0.05348883923017445
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombCap0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012254896810236475,
+        0.03847769144138041,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013975,
+        0.0382,
+        -0.03450000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.0134,
+        0.03820000000000001,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombCap1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.012254896810236476,
+        0.045777691441380414,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013975,
+        0.045500000000000006,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_LoopCombLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.013399999999999997,
+        0.0455,
+        -0.034499999999999996
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopLowerAnchor": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014999999999999998,
+        0.035949999999999996,
+        -0.053488839230174445
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopLowerFilm": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.014400000000000003,
+        0.036525,
+        -0.05348883923017445
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombCap0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012254896810236475,
+        0.03847769144138041,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombFilm0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013975,
+        0.0382,
+        -0.03450000000000001
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombLace0": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.0134,
+        0.03820000000000001,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombCap1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.012254896810236476,
+        0.045777691441380414,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombFilm1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013975,
+        0.045500000000000006,
+        -0.0345
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_LoopCombLace1": {
+      "classification": "stationary/module-fixed",
+      "phase": "fixed_neutral_steering",
+      "hand": "fixed-frame",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.013399999999999997,
+        0.0455,
+        -0.034499999999999996
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_Front_Membrane": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.08481703073590563,
+        -0.029632257953607546,
+        -0.0437832961143361
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_LeadingEdge": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.08880599128629396,
+        -0.03179093066576845,
+        -0.0032
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_LeadingBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.0889369967772973,
+        -0.031496687515391086,
+        -0.0035500000000000006
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_RibPreform": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.07762056750092952,
+        -0.026308357327949203,
+        -0.038855710726779596
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_RibBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.07758316033041149,
+        -0.02639237520840312,
+        -0.03885571072676122
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampSaddle": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.02702909298907828,
+        -0.00500648831819017,
+        -0.0010066132419276105
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampCover": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.027811446789162746,
+        -0.003220302260530861,
+        -0.0007459662814162392
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_CoverLiner": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.028420711258121307,
+        -0.004536681729754782,
+        -0.0028499999999999997
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_SaddleBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.02821111446476055,
+        -0.005007443835335443,
+        -0.003199999999999993
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampScrew0": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.026420594710702655,
+        -0.0039889007094242165,
+        -9.238255009760933e-21
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampNut0": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.027397005812374708,
+        -0.0017958454686204622,
+        1.7531036217647009e-19
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampScrew1": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.02925258562939472,
+        -0.005249784302959198,
+        -0.00045000000000000004
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_ClampNut1": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.03022899673106677,
+        -0.0030567290621554425,
+        -0.00044999999999999993
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_Membrane": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.08481703073590488,
+        0.029632257953607206,
+        -0.043783296114336366
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_LeadingEdge": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.08909037278367012,
+        0.031152199364843546,
+        -0.0032000000000000006
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_LeadingBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.08895936729266658,
+        0.031446442515220795,
+        -0.0035499999999999998
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_RibPreform": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.07753151737749109,
+        0.026508367179921603,
+        -0.038855710726776294
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_RibBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.07756892454792798,
+        0.02642434929943143,
+        -0.03885571072680267
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampSaddle": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.02780585767231126,
+        0.003154593649366834,
+        -0.0009879595589589775
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampCover": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.027006310965660342,
+        0.0049171256164326155,
+        -0.0007305027803234746
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_CoverLiner": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.02843087967419821,
+        0.004513843093313717,
+        -0.00285
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_SaddleBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.02864047646755895,
+        0.004043080987733058,
+        -0.003199999999999996
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampScrew0": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.026685459845282186,
+        0.0033940038770335027,
+        2.4943288526354518e-20
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampNut0": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.025709048743610137,
+        0.005587059117837258,
+        2.385714915370872e-19
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampScrew1": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.02951745076397425,
+        0.0046548874705684825,
+        -0.00045
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_ClampNut1": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.0285410396623022,
+        0.006847942711372237,
+        -0.00045000000000000004
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_lowerHookScrew": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "R",
+      "root_family": "RFront",
+      "axis_m": [
+        0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        0.030022947341949748,
+        -0.0059,
+        0.01142082576726924
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Front_upperHookScrew": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.030022947341949754,
+        -0.005900000000000002,
+        0.06000781564766798
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_Rear_lowerHookScrew": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "R",
+      "root_family": "RRear",
+      "axis_m": [
+        0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        0.030022947341949744,
+        0.0059,
+        0.011420825767269238
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_R_Rear_upperHookScrew": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.030022947341949765,
+        0.0059000000000000025,
+        0.06000781564766798
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_TowerPreform0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.023496272895145536,
+        -0.007607886164104787,
+        0.03232064013556608
+      ],
+      "animation": "fixed"
+    },
+    "WM1_R_TowerPreform1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.022956070269624054,
+        0.005587169288125795,
+        0.03239209383184896
+      ],
+      "animation": "fixed"
+    },
+    "WM1_MotorR": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "R",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        0.009000000000000003,
+        -0.0029999999999999996,
+        -0.009922343536030201
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_Front_Membrane": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.0848170307358918,
+        -0.029632257953601443,
+        -0.043783296114337664
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_LeadingEdge": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.08880599128629402,
+        -0.0317909306657685,
+        -0.0032
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_LeadingBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.0889369967772974,
+        -0.0314966875153912,
+        -0.0035499999999999998
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_RibPreform": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.07762056750091652,
+        -0.026308357327943614,
+        -0.03885571072677431
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_RibBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.07758316033039735,
+        -0.026392375208397184,
+        -0.03885571072677884
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampSaddle": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.027029092989078282,
+        -0.005006488318190179,
+        -0.001006613241927612
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampCover": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.02781144678916274,
+        -0.0032203022605308755,
+        -0.0007459662814162381
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_CoverLiner": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.0284207112581213,
+        -0.004536681729754797,
+        -0.00285
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_SaddleBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.028211114464760465,
+        -0.0050074438353354565,
+        -0.0031999999999999963
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampScrew0": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.02642059471070266,
+        -0.0039889007094242295,
+        8.930313176102244e-21
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampNut0": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.027397005812374715,
+        -0.001795845468620478,
+        6.865349868988004e-19
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampScrew1": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.029252585629394708,
+        -0.005249784302959212,
+        -0.0004499999999999999
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_ClampNut1": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.030228996731066757,
+        -0.0030567290621554568,
+        -0.00045000000000000037
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_Membrane": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.0848170307358981,
+        0.029632257953604243,
+        -0.04378329611433567
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_LeadingEdge": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.08909037278367013,
+        0.03115219936484358,
+        -0.003200000000000001
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_LeadingBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.08895936729266665,
+        0.0314464425152209,
+        -0.0035499999999999998
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_RibPreform": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.07753151737747759,
+        0.026508367179915664,
+        -0.03885571072677658
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_RibBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.07756892454794376,
+        0.026424349299438477,
+        -0.038855710726802675
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampSaddle": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.027805857672311265,
+        0.0031545936493668453,
+        -0.0009879595589589775
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampCover": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.027006310965660342,
+        0.004917125616432626,
+        -0.0007305027803234754
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_CoverLiner": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.0284308796741982,
+        0.0045138430933137335,
+        -0.002850000000000001
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_SaddleBond": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.02864047646755891,
+        0.004043080987733081,
+        -0.0031999999999999976
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampScrew0": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.026685459845282197,
+        0.0033940038770335157,
+        6.528366873564387e-20
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampNut0": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.025709048743610134,
+        0.00558705911783727,
+        1.4379651544701157e-19
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampScrew1": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.02951745076397424,
+        0.004654887470568496,
+        -0.00045000000000000015
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_ClampNut1": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.028541039662302196,
+        0.006847942711372251,
+        -0.0004499999999999993
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_lowerHookScrew": {
+      "classification": "modeledmovingrigid",
+      "phase": "front_root_rigid",
+      "hand": "L",
+      "root_family": "LFront",
+      "axis_m": [
+        -0.025,
+        -0.003,
+        0
+      ],
+      "angle_multiplier": -1,
+      "saved_COM_m": [
+        -0.030022947341949754,
+        -0.0059,
+        0.011420825767269238
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Front_upperHookScrew": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.030022947341949765,
+        -0.005900000000000003,
+        0.06000781564766796
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_Rear_lowerHookScrew": {
+      "classification": "modeledmovingrigid",
+      "phase": "rear_root_rigid",
+      "hand": "L",
+      "root_family": "LRear",
+      "axis_m": [
+        -0.025,
+        0.003,
+        0
+      ],
+      "angle_multiplier": 1,
+      "saved_COM_m": [
+        -0.03002294734194977,
+        0.0059000000000000025,
+        0.01142082576726924
+      ],
+      "animation": "rigid_transform"
+    },
+    "WM1_L_Rear_upperHookScrew": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.030022947341949765,
+        0.005900000000000001,
+        0.06000781564766796
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_TowerPreform0": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.023496272894959737,
+        -0.007607886164244197,
+        0.03232064013704489
+      ],
+      "animation": "fixed"
+    },
+    "WM1_L_TowerPreform1": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.022956070026405807,
+        0.005587171362329949,
+        0.032392105523623295
+      ],
+      "animation": "fixed"
+    },
+    "WM1_MotorL": {
+      "classification": "stationary/module-fixed",
+      "phase": "module_fixed",
+      "hand": "L",
+      "root_family": "",
+      "axis_m": null,
+      "angle_multiplier": null,
+      "saved_COM_m": [
+        -0.009000000000000001,
+        -0.0030000000000000005,
+        -0.009922343536030201
+      ],
+      "animation": "fixed"
+    }
+  },
+  "warnings": [
+    "No solved bar deformation: hide bars or ghost the saved shape explicitly as reference-only.",
+    "OEM-included motor shafts rotate kinematically without new paid mass.",
+    "Left transformations mirror right, not same signed global Z rotation.",
+    "All bodies not mapped as moving remain fixed at neutral steering."
+  ]
+}
