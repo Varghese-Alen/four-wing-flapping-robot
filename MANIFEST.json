@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "4afbe137df960a2f58a242673e12a91a719e0fd49529d67698aced63f52d14b0",
-      "bytes": 3816
+      "sha256": "f9fee4540dadc759199fb76a5e33a4f3015f145275bf6074c627eccc43018615",
+      "bytes": 5316
     },
     {
       "path": "analysis/README.md",
@@ -163,28 +163,28 @@
     },
     {
       "path": "docs/media-specification.md",
-      "sha256": "a423e41cb3b578a9e09cfcb8c411758b42c19fede2702a91225a813961af3ce0",
-      "bytes": 4878
+      "sha256": "5af07a4110f41ce3b5f6b5f7c72157099d86981ddacff9861e35d54100dd681e",
+      "bytes": 5580
     },
     {
       "path": "docs/numerical-evidence.md",
-      "sha256": "0b2cf6d1e19113affead9aafddd02370e14d45a043b1302d53fe57fbc1bde322",
-      "bytes": 5724
+      "sha256": "3bcea28c08aebd484923d89069aac06664907ca7d1ff08929b8dfd9c88a9c0e1",
+      "bytes": 6144
     },
     {
       "path": "docs/scope.md",
-      "sha256": "fb472d415cdf727015a5acf0cb44aea3649e8c74972f9b35b7198a5784042923",
-      "bytes": 1949
+      "sha256": "35764d7b57e0882ba50911eec3d14161cd0ac5dd18eca1d2c8e32171fa51a963",
+      "bytes": 2260
     },
     {
       "path": "docs/technical-notes.md",
-      "sha256": "3dac6c34277f9d4cf145ebb2b4aef4b41c658a22ec0de142bb1d4de47864d36e",
-      "bytes": 3431
+      "sha256": "e08a78c7e5f0aa723ebb7ecbab12c6b55f6e8d43bf6e5cd753ea343f96f4827e",
+      "bytes": 3451
     },
     {
       "path": "media/README.md",
-      "sha256": "2eb4fc525fc3f5332f89ca8b02612d7edf17009f9bdadf3715906046ce332e8d",
-      "bytes": 3019
+      "sha256": "072075ddc9796244cc67d407099fa0803d7979ce08e4c24d7e2ca146e80e1617",
+      "bytes": 3383
     },
     {
       "path": "media/anatomy-dark-1600.webp",
@@ -208,8 +208,8 @@
     },
     {
       "path": "media/asset-manifest.json",
-      "sha256": "9db8607accd6c620f31dcb993ef14b7164877af8ccb0ecb32ef6bf6146b7b2fe",
-      "bytes": 8059
+      "sha256": "37be20545219d366030a7d57c7ebf9f45be0349a1a2d853612a905dbb7f17a25",
+      "bytes": 13771
     },
     {
       "path": "media/bench-dark-1600.webp",
@@ -260,6 +260,136 @@
       "path": "media/card-light.webp",
       "sha256": "2ed9eabefa5e11de07dbe1e5391f8fd6fce6c28cfd6c199456a6955d40b368dd",
       "bytes": 92792
+    },
+    {
+      "path": "media/cfd-mesh-check-dark-1600.webp",
+      "sha256": "392e27f0fdce7ce123095ab225ae4b260bc68e4718029addf7d14dd868ce50ef",
+      "bytes": 44230
+    },
+    {
+      "path": "media/cfd-mesh-check-dark-800.webp",
+      "sha256": "2e1b151932bf77158992c254a5c44d2d2a122f09e8715c6569c1e0a9cf8176c8",
+      "bytes": 46282
+    },
+    {
+      "path": "media/cfd-mesh-check-dark.svg",
+      "sha256": "486caff4f1f8e82a96d1c5d469d1492ad69ef4eb01aa167947760bd092e99189",
+      "bytes": 57963
+    },
+    {
+      "path": "media/cfd-mesh-check-light-1600.webp",
+      "sha256": "07a1e194d0ee6f8bda8f1136efe7db0a51be6e86d3cf26844812af51a3b6869a",
+      "bytes": 44732
+    },
+    {
+      "path": "media/cfd-mesh-check-light-800.webp",
+      "sha256": "51dcc53dfdf9a8d1f3cd7626738da113cbd38690b051dc99dd365e0551eb436e",
+      "bytes": 43600
+    },
+    {
+      "path": "media/cfd-mesh-check-light.svg",
+      "sha256": "df60a8f640a1a717b1a3f079d145de8351b3e6d776ce90c922a727170552b23b",
+      "bytes": 57963
+    },
+    {
+      "path": "media/cfd-slice-dark.mp4",
+      "sha256": "cb4ae3ae9551f18738052cb5df95690c12f29f820c5a7f1ba7fee4a373203850",
+      "bytes": 1023279
+    },
+    {
+      "path": "media/cfd-slice-light.mp4",
+      "sha256": "d190690262bce1124643751e1fecbee0cf4af7ecaa8dc1a6bf6ff86bcf3f529e",
+      "bytes": 1000290
+    },
+    {
+      "path": "media/cfd-slice-poster-dark.webp",
+      "sha256": "953ffa7d6992fe20f04df69c99b7e7bc4f6b01c7c9e4a6e831c422d5a74b94aa",
+      "bytes": 19892
+    },
+    {
+      "path": "media/cfd-slice-poster-light.webp",
+      "sha256": "0ef265b65d1e0c802ca793b58ad84d8a44f7c627399ea2a415b5ed4ebaae9c7b",
+      "bytes": 18548
+    },
+    {
+      "path": "media/cfd-spring-dark-1600.webp",
+      "sha256": "b878b3238d223da99d61f77cf38b1bce0a1c5221d6cac3764ea4eda40e77737a",
+      "bytes": 15460
+    },
+    {
+      "path": "media/cfd-spring-dark-800.webp",
+      "sha256": "b20eeb7d2a9abfd92673e8baf12e043a3ad74412117223df32b5823be8399fd9",
+      "bytes": 22428
+    },
+    {
+      "path": "media/cfd-spring-dark.svg",
+      "sha256": "1026a802e6c6c3115167c71e9aed7e07cdd8d300bbd9d98c1d517e22572732f7",
+      "bytes": 44787
+    },
+    {
+      "path": "media/cfd-spring-light-1600.webp",
+      "sha256": "0e3183b69d14a358b043f4e5c0f3554b9a58dbb00f8c53b14398b7fa09a55afe",
+      "bytes": 15506
+    },
+    {
+      "path": "media/cfd-spring-light-800.webp",
+      "sha256": "d141b05de60bfc45bd3696235bb12df5ee6861f7b4fcb76b2bc2fecdd08098c8",
+      "bytes": 23080
+    },
+    {
+      "path": "media/cfd-spring-light.svg",
+      "sha256": "061eb19b8a215e9a1c202f0f7dd1ff8b1fd23e93cd0f3dffd6f71eea0382f83b",
+      "bytes": 44787
+    },
+    {
+      "path": "media/cfd-torque-dark-1600.webp",
+      "sha256": "adf19126ed97af0c3a6c4fdc5c58c7c08f6fa65351722f4a21ce4061ffe2445a",
+      "bytes": 33082
+    },
+    {
+      "path": "media/cfd-torque-dark-800.webp",
+      "sha256": "a42b726d6e0c381198fa51be0d823f76a1be1efa2839b36a3859844b2dff06a2",
+      "bytes": 37822
+    },
+    {
+      "path": "media/cfd-torque-dark.svg",
+      "sha256": "cacba9c89a8a4d28e72476d16cc6fa27bf2a18712e042ad800c964cd83320930",
+      "bytes": 47755
+    },
+    {
+      "path": "media/cfd-torque-light-1600.webp",
+      "sha256": "251e4c2e1458f4fe5c292af96bd6d02988d94bbfd91f87b2108d9b5a2c5943d2",
+      "bytes": 33928
+    },
+    {
+      "path": "media/cfd-torque-light-800.webp",
+      "sha256": "0375cee435e2ad5071a64c0b98cdbd3e5b98ac65b5d1a38435a07e69ee5c3449",
+      "bytes": 38904
+    },
+    {
+      "path": "media/cfd-torque-light.svg",
+      "sha256": "5bf4ad9327523cd06922600a4581f3d877bc233a22a28568b2cf9903d3ea3fc5",
+      "bytes": 47755
+    },
+    {
+      "path": "media/cfd-wake-dark.mp4",
+      "sha256": "2e94d3ca6c8a2d3201dfcf188c010e88e08e9f9084267f7c0a4494d1fc30ef14",
+      "bytes": 1529570
+    },
+    {
+      "path": "media/cfd-wake-light.mp4",
+      "sha256": "dd559cde8cc1defd5c93df62415431a74005218cde6ca048dacf745960867eb0",
+      "bytes": 2161384
+    },
+    {
+      "path": "media/cfd-wake-poster-dark.webp",
+      "sha256": "40e529c24d9335bb805a6e74a55d1a5ee424d4fe8703a6aabbdbe97091031372",
+      "bytes": 32956
+    },
+    {
+      "path": "media/cfd-wake-poster-light.webp",
+      "sha256": "8481c88ad78fbde5025f4d5a6e5686410189e0607a77a34af0a1406c7d5e2845",
+      "bytes": 42316
     },
     {
       "path": "media/drive-dark-1600.webp",
@@ -407,6 +537,36 @@
       "bytes": 12274
     },
     {
+      "path": "media/wing-bending-dark-1600.webp",
+      "sha256": "eb72578c969abb09743ba262526dfbd6f84f1e53eef325ed4948bc5d3c6c1396",
+      "bytes": 28092
+    },
+    {
+      "path": "media/wing-bending-dark-800.webp",
+      "sha256": "1d079ab9ecaad356188ab87499f701f0d5bc7bc8d9b5912a277ed9922644aeee",
+      "bytes": 35454
+    },
+    {
+      "path": "media/wing-bending-dark.svg",
+      "sha256": "4e715c1eb9e2dcdf04260581074dec110a9c0e1e624621dab252699a23bc85aa",
+      "bytes": 50852
+    },
+    {
+      "path": "media/wing-bending-light-1600.webp",
+      "sha256": "1b1aaf90059046516311b6ddb04e0bfd65c1be8a3e180ff701703e4392b86c1b",
+      "bytes": 28622
+    },
+    {
+      "path": "media/wing-bending-light-800.webp",
+      "sha256": "a2f3a31c3e37a2e9fae98e7dd8764f217ac2f38ac366aa95f72764288e79c04d",
+      "bytes": 36188
+    },
+    {
+      "path": "media/wing-bending-light.svg",
+      "sha256": "6b199ed8fc8932d365fe95af3c4571ed19a5c040ef271daa80f17440a8fd4d6e",
+      "bytes": 50852
+    },
+    {
       "path": "models/README.md",
       "sha256": "5433c943eb16872967078a99498af40f8e6939d1bb5c946cbc3277a5d7132098",
       "bytes": 1286
@@ -425,6 +585,196 @@
       "path": "models/exchange-checks.json",
       "sha256": "04192fd4ffc6d6fd46ce0842df1e55bc7b625d1af7893e672f9243f4f08e3b1a",
       "bytes": 631
+    },
+    {
+      "path": "simulation/README.md",
+      "sha256": "ea4b7d43609710426228dcc78285e7178a2d12fb0cd6ac4216fa9cd03af0f8ee",
+      "bytes": 5327
+    },
+    {
+      "path": "simulation/cfd/make_case.py",
+      "sha256": "fcae8d07ba4c55c64e10649e40dbb0d1e14c0e7ecc610ace7f28e6d9c08abc83",
+      "bytes": 7392
+    },
+    {
+      "path": "simulation/cfd/of-env.sh",
+      "sha256": "879c7c2eed424379eb4756197dce1d8e521fec204895c11ac45c967fd8ddeefc",
+      "bytes": 875
+    },
+    {
+      "path": "simulation/cfd/run_case.sh",
+      "sha256": "68bc59e65345df818930e55768015f76b2f6a948d5b45ae37fd7376aaf693455",
+      "bytes": 898
+    },
+    {
+      "path": "simulation/dynamics/spring_study.m",
+      "sha256": "e35ff49166c90a7613cadb48ac0f0dd85e0918ccc322c9550dd08b19dc196ae6",
+      "bytes": 4635
+    },
+    {
+      "path": "simulation/post/common_pv.py",
+      "sha256": "8b53bd0e39f9c2c8d2198a8b46459f1995fb048d2526e586afe7fc0e436fcbc9",
+      "bytes": 860
+    },
+    {
+      "path": "simulation/post/fit_torque.py",
+      "sha256": "6a4b5ac6256ee04749e1e5d0313af946fb25f6ef729024d6976578efdbfe5f50",
+      "bytes": 2232
+    },
+    {
+      "path": "simulation/post/make_charts.py",
+      "sha256": "fb8f9166a83ff4376f91b520ce2feb62d0ba8f6ff94033095057e4d70a0818e7",
+      "bytes": 6103
+    },
+    {
+      "path": "simulation/post/map_pressure.py",
+      "sha256": "8151b39e387d0b790fac7e7fb529035af978f6e86ca77fbcf8e44173486e2a9c",
+      "bytes": 2220
+    },
+    {
+      "path": "simulation/post/render.py",
+      "sha256": "87d6345d2bb382ee83306dc9ccb33001fd325d715f9d8e0ac1f805251382c1a5",
+      "bytes": 3921
+    },
+    {
+      "path": "simulation/results/airflow/coarse-17hz.csv",
+      "sha256": "c02f4af806f38798af037ead03e5fef7568abea769296442e3dfc6d2ed72f75c",
+      "bytes": 119158
+    },
+    {
+      "path": "simulation/results/airflow/coarse-17hz.json",
+      "sha256": "c65c88bbeb471fcbed66f01e2b8b1d031b0b7bfe24408b9302bd0afab9235d6b",
+      "bytes": 1434
+    },
+    {
+      "path": "simulation/results/airflow/coarse-half-step.csv",
+      "sha256": "c19bfcef66d2ec2293020e10b6f51b39314ad7b31704daec4c8b3d0ec2a866e0",
+      "bytes": 158700
+    },
+    {
+      "path": "simulation/results/airflow/coarse-half-step.json",
+      "sha256": "ef20b78a34b12af06965dc6bf420efb6be192da1a7a0ea868d7675411e34a7be",
+      "bytes": 956
+    },
+    {
+      "path": "simulation/results/airflow/coarse-mesh-check.txt",
+      "sha256": "3011672354356e7eff4f93e77fb737abf773c936fb7a5eb5bae4d7db1be9c94b",
+      "bytes": 1808
+    },
+    {
+      "path": "simulation/results/airflow/coarse.csv",
+      "sha256": "f4577f19826d3804d8d4effd13e784d67a03c8aa7de8eec537b4daa8a5cbb9a6",
+      "bytes": 158308
+    },
+    {
+      "path": "simulation/results/airflow/coarse.json",
+      "sha256": "5438474f4292e50975fd0ae37fd1f9dc35f7c680d64330cf4161bfc0caae5d38",
+      "bytes": 1899
+    },
+    {
+      "path": "simulation/results/airflow/fine-mesh-check.txt",
+      "sha256": "ce6046f65f7ac71eaddcf5aee0284dc4927330b67d5d039fd8b9d04f1e892a49",
+      "bytes": 1787
+    },
+    {
+      "path": "simulation/results/airflow/fine.csv",
+      "sha256": "c2cfea7f3b4732bc457b6c0a2f767eeaafd7eca40262e0958c8a40d4ab6a83c1",
+      "bytes": 237832
+    },
+    {
+      "path": "simulation/results/airflow/fine.json",
+      "sha256": "37a931b517a284e07cd37fd6b3c58d99478a48168c4e9040ffba8ffa8f342e98",
+      "bytes": 1429
+    },
+    {
+      "path": "simulation/results/airflow/medium-mesh-check.txt",
+      "sha256": "e6088307491be8c26402cfc98a6776e8f4034610509f84f316e6b64a5cd67848",
+      "bytes": 1782
+    },
+    {
+      "path": "simulation/results/airflow/medium.csv",
+      "sha256": "4baafb1d062c6e03b3a2bb79742ffed82ff3687cc7d9649cb0859519563090bd",
+      "bytes": 158645
+    },
+    {
+      "path": "simulation/results/airflow/medium.json",
+      "sha256": "b7f5d317f611e99daae3e8a2589adcb0817c1568658ec99d53d72d3643fa812b",
+      "bytes": 956
+    },
+    {
+      "path": "simulation/results/spring/forced_response.csv",
+      "sha256": "ba87f291f69d30ff81173d656e688840eb3bd6a45b3466727ed242534022dc57",
+      "bytes": 2202
+    },
+    {
+      "path": "simulation/results/spring/mesh-and-cycle-sensitivity.json",
+      "sha256": "b2ef08cd36821d2e500217b78835549a148e0786b8fb1d8d426d239deff05d34",
+      "bytes": 1753
+    },
+    {
+      "path": "simulation/results/spring/power_openfoam_cfd.csv",
+      "sha256": "bfafd93fd6d780c6d44f579760c1a9929ef5cfde778b2ac65eaaac9dbe53c954",
+      "bytes": 88902
+    },
+    {
+      "path": "simulation/results/spring/power_paper_quasi_steady.csv",
+      "sha256": "eef271515afe22fcf1e7779bbbf99b2cd520d531e703aa15e33c879a74fa71a3",
+      "bytes": 88882
+    },
+    {
+      "path": "simulation/results/spring/spring_study.json",
+      "sha256": "b87990fd512e0f4baa2c0e61a9711e55625eb1f2c615e957ce7f33df1bca2992",
+      "bytes": 893
+    },
+    {
+      "path": "simulation/results/structure/bending-E120.csv",
+      "sha256": "de7f8c02fb89fb8be964b9622dc4e738cd6f4839964707e4978d32407043f279",
+      "bytes": 12076
+    },
+    {
+      "path": "simulation/results/structure/bending-E50.csv",
+      "sha256": "2723dae3baa9fa0190e46a7db8345b21280419be4c6aec29dd1b7e897df2293e",
+      "bytes": 12400
+    },
+    {
+      "path": "simulation/results/structure/modes-E120-vacuum.csv",
+      "sha256": "08ba7bcff809efe6c7562f390f90f4008703cce16bdc33766e917d7692d36e7c",
+      "bytes": 652
+    },
+    {
+      "path": "simulation/results/structure/modes-E120-with-air.csv",
+      "sha256": "29dbe98cdb40ebb2f88784bb6b370fe0f398d0f669f005836d5f12ab188e3c99",
+      "bytes": 652
+    },
+    {
+      "path": "simulation/results/structure/modes-E50-vacuum.csv",
+      "sha256": "01bcb57464562d158e0d287ba20016003c89b2aebb893dc82643127219a0b666",
+      "bytes": 652
+    },
+    {
+      "path": "simulation/results/structure/modes-E50-with-air.csv",
+      "sha256": "86d46a7e62803f662328665396021e6b62ff011121416d3fe8bc9305694d4065",
+      "bytes": 652
+    },
+    {
+      "path": "simulation/results/structure/peak-pressure.csv",
+      "sha256": "e8ad0a2dddd20130df127d11a520da1f1d15ddf99b1921fd564896ec2554745e",
+      "bytes": 12041
+    },
+    {
+      "path": "simulation/structure/geometry.inp",
+      "sha256": "86c3553819fa76c119c7f314184d0dec5828c3ede05f2bcc5228630db24fa30b",
+      "bytes": 998
+    },
+    {
+      "path": "simulation/structure/modal.inp",
+      "sha256": "7f155a8c2555779fa73e218f23d2bdfbcb3cfa8dac6050ae9d445df248945565",
+      "bytes": 1359
+    },
+    {
+      "path": "simulation/structure/static.inp",
+      "sha256": "10a1c6d931e512b96f653d68df23f2d1f39da04ea97d49732db1af9fbebbbdec",
+      "bytes": 2059
     },
     {
       "path": "tools/make_website_plots.py",

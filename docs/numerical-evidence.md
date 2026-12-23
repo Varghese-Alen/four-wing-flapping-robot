@@ -2,6 +2,10 @@
 
 I compared a no-spring drive, one fixed spring setting and a three-setting spring menu under the same prescribed motion. The useful result is the size of the remaining advantage: most of the predicted reduction comes from adding a suitable fixed spring, not from the menu.
 
+## Later airflow result
+
+The tables below use the original assumed air load. An OpenFOAM simulation of one rigid wing later gave about 2.6 times the energy loss per cycle. With those loads the fixed spring saves 4.5% (4.85 W to 4.63 W) instead of 16%, and three settings add 0.05%. The simulated drag is outside the range covered by the original sensitivity cases. See [the simulation record](../simulation/README.md).
+
 ## Positive mechanical power
 
 The metric is equal-weight mean **positive mechanical input power across both drives** at 17, 18.5 and 20 Hz. Negative work is not credited as electrical regeneration.

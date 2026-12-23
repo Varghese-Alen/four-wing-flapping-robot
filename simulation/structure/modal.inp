@@ -1,0 +1,77 @@
+! Frame modes with film mass (and, if airin=1, entrained air) lumped on the frame. Replace ecfin (Pa) and airin (0 or 1) before running.
+ECF=ecfin
+/INPUT,geometry,inp
+/PREP7
+LSEL,S,LINE,,1,2
+LATT,1,,2,,51,,1
+LESIZE,ALL,0.002
+LMESH,ALL
+LSEL,S,LINE,,7,8
+LATT,1,,2,,51,,2
+LESIZE,ALL,0.002
+LMESH,ALL
+ALLSEL
+! lump film (and strip-theory air, rho*pi*c/4 per unit area) onto the nearest frame node over a 2 mm grid
+ET,4,MASS21,,,2
+*GET,NN,NODE,,NUM,MAX
+*DIM,MN,ARRAY,NN
+*DO,IX,1,70
+ XX=(IX-0.5)*0.002
+ CH=0.088
+ *IF,XX,GT,0.065,THEN
+  CH=0.114-0.4*XX
+ *ENDIF
+ NY=NINT(CH/0.002)
+ *DO,IY,1,NY
+  YY=-(IY-0.5)*CH/NY
+  N1=NODE(XX,YY,0)
+  MA=5E-6*1390
+  *IF,airin,EQ,1,THEN
+   MA=MA+1.225*3.14159265*CH/4
+  *ENDIF
+  MN(N1)=MN(N1)+MA*0.002*CH/NY
+ *ENDDO
+*ENDDO
+R0=100
+TYPE,4
+*DO,I,1,NN
+ *IF,MN(I),GT,0,THEN
+  R,R0+I,MN(I)
+  REAL,R0+I
+  E,I
+ *ENDIF
+*ENDDO
+NSEL,S,LOC,Y,0
+NSEL,R,LOC,X,0,0.00601
+D,ALL,ALL
+ALLSEL
+FINISH
+/SOLU
+ANTYPE,MODAL
+MODOPT,LANB,8
+MXPAND,8
+SOLVE
+FINISH
+/POST1
+*CFOPEN,modes,csv
+*VWRITE
+('mode,freq_Hz,tip_z,tip_rot_x,rib_tip4_z,rib_tip5_z')
+NT=NODE(0.14,0,0)
+N4=NODE(0.14,-0.058,0)
+N5=NODE(0.065,-0.088,0)
+*DO,I,1,8
+ SET,1,I
+ *GET,FQ,MODE,I,FREQ
+ *VWRITE,I,FQ,UZ(NT),ROTX(NT),UZ(N4),UZ(N5)
+(F4.0,',',F12.4,',',E13.5,',',E13.5,',',E13.5,',',E13.5)
+*ENDDO
+*CFCLOS
+NSEL,ALL
+*DO,I,1,4
+ SET,1,I
+ /OUTPUT,shape%I%,txt
+ PRNSOL,U,Z
+ /OUTPUT
+*ENDDO
+NLIST
+FINISH

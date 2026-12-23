@@ -19,6 +19,9 @@ Captions and explanations are live text outside the images. Necessary scientific
 | `strokes` | 1800 × 600 | 900 × 300 | WebP |
 | `result-bars` | 1600 × 900 | 800 × 450 | SVG and WebP |
 | `stiffness-map` | 1600 × 1200 | 800 × 600 | SVG and WebP |
+| `cfd-torque`, `cfd-mesh-check`, `cfd-spring`, `wing-bending` | 1600 × 900 | 800 × 450 | SVG and WebP |
+| `cfd-wake`, `cfd-slice` | 1280 × 844 | Responsive display | MP4 |
+| `cfd-wake-poster`, `cfd-slice-poster` | 1280 × 844 | Responsive display | WebP |
 | `motion-poster` | 1280 × 960 | Responsive display | WebP |
 | `motion` | 1280 × 960 | Responsive display | MP4 |
 
@@ -29,6 +32,10 @@ Every listed asset has a light and dark variant. WebP figures use responsive `sr
 Each theme MP4 is H.264, 1280 × 960, 60 frames per second and six seconds, with no audio. It contains two cycles of the exact retained 20 Hz geometric prescription at 60 times slower speed. Each cycle has 60 distinct rendered states; each state is held for three video frames. Fast gear rotation is therefore undersampled. Controls are visible; there is no automatic playback. Motion stops when leaving the article or hiding the tab. Theme changes retain its time and manual playing state where browser policy permits.
 
 The spring bars and wiring are omitted from moving and nonneutral stroke views because no valid deformed sequence is available. The static neutral views retain their authentic geometry. The video does not show solved motor response, wakes, airflow, elastic modes or flight. The stroke strip is ordered left, middle, right for the right front root: approximately +24°, 0°, −24°. Other roots have their prescribed opposite signs. These are root angles, not screen angles. The front projection mainly changes projected span; the perspective clip shows the stroke more clearly.
+
+## Airflow videos
+
+The `cfd-wake` and `cfd-slice` clips are rendered in ParaView from the fine mesh OpenFOAM fields. Each shows the third computed cycle, 50 saved states, repeated three times at 60 times slower speed. The wake view draws surfaces of equal vortex strength, coloured by air speed, with the pressure on the visible wing face. The slice view shows vorticity on a plane through the wing at 65% span. The wing is rigid and alone.
 
 ## Numerical figures
 
