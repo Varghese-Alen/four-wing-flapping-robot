@@ -1,0 +1,112 @@
+! Nonlinear static check: can the spar and ribs carry the rigid-wing CFD pressure at one instant?
+! ecfin = carbon modulus, hsize = beam element length, nsteps = first load step count; load.inp (written by post/map_pressure.py) defines PT(x,y) [Pa], OMG [rad/s], ALF [rad/s2]
+ECF=ecfin
+/INPUT,geometry,inp
+/PREP7
+LSEL,S,LINE,,1,2
+LATT,1,,2,,51,,1
+LSEL,S,LINE,,7,8
+LATT,1,,2,,51,,2
+ALLSEL
+LESIZE,ALL,hsize
+LMESH,1,2
+LMESH,7,8
+/INPUT,load,inp
+*GET,NN,NODE,,NUM,MAX
+*DIM,FN,ARRAY,NN
+*DIM,MN,ARRAY,NN
+FTOT=0
+*DO,IX,1,70
+ XX=(IX-0.5)*0.002
+ CH=0.088
+ *IF,XX,GT,0.065,THEN
+  CH=0.114-0.4*XX
+ *ENDIF
+ NY=NINT(CH/0.002)
+ *DO,IY,1,NY
+  YY=-(IY-0.5)*CH/NY
+  N1=NODE(XX,YY,0)
+  DA=0.002*CH/NY
+  FN(N1)=FN(N1)+PT(XX,YY)*DA
+  FTOT=FTOT+PT(XX,YY)*DA
+  MN(N1)=MN(N1)+5E-6*1390*DA
+ *ENDDO
+*ENDDO
+ET,4,MASS21,,,2
+TYPE,4
+*DO,I,1,NN
+ *IF,MN(I),GT,0,THEN
+  R,100+I,MN(I)
+  REAL,100+I
+  E,I
+  F,I,FZ,FN(I)
+ *ENDIF
+*ENDDO
+NSEL,S,LOC,Y,0
+NSEL,R,LOC,X,0,0.00601
+D,ALL,ALL
+ALLSEL
+OMEGA,0,OMG
+DOMEGA,0,ALF
+FINISH
+/SOLU
+ANTYPE,STATIC
+NLGEOM,ON
+OUTRES,ALL,ALL
+KBC,0
+TIME,1
+NSUBST,nsteps,200000,50
+LNSRCH,ON
+AUTOTS,ON
+NEQIT,40
+SOLVE
+FINISH
+/POST1
+NT=NODE(0.14,0,0)
+N4=NODE(0.14,-0.058,0)
+N5=NODE(0.065,-0.088,0)
+*CFOPEN,static,csv
+*VWRITE
+('load_fraction,tip_x_m,tip_z_m,rib4_z_m,rib5_z_m,spar_smax_Pa,rib_smax_Pa,total_force_N')
+SET,LAST
+*GET,NS,ACTIVE,,SET,NSET
+*DO,I,1,NS
+ SET,,,,,,,I
+ *GET,TT,ACTIVE,,SET,TIME
+ ! largest fibre stress bound per section: |axial| + |bending y| + |bending z| from the beam section output
+ *DO,IS,1,2
+  ALLSEL
+  ESEL,S,SEC,,IS
+  ESEL,R,TYPE,,2
+  ETABLE,ERAS
+  *DO,J,31,35
+   ETABLE,S%J%,SMISC,%J%
+  *ENDDO
+  SABS,1
+  SMAX,BYM,S32,S33
+  SMAX,BZM,S34,S35
+  SADD,TMP,BYM,BZM
+  SADD,TOT,TMP,S31
+  SABS,0
+  ESORT,ETAB,TOT,0,1
+  *GET,SM%IS%,SORT,,MAX
+  EUSORT
+ *ENDDO
+ SA=SM1
+ SB=SM2
+ ALLSEL
+ *VWRITE,TT,UX(NT),UZ(NT),UZ(N4),UZ(N5),SA,SB,FTOT
+(F8.4,7(',',E13.5))
+*ENDDO
+*CFCLOS
+/HEADER,OFF,OFF,OFF,OFF,OFF,OFF
+/PAGE,99999,240,99999,240
+SET,LAST
+/OUTPUT,disp,txt
+PRNSOL,U,COMP
+/OUTPUT,nodes,txt
+NLIST,ALL,,,COORD
+/OUTPUT,elems,txt
+ELIST,ALL,,,0,0
+/OUTPUT
+FINISH

@@ -18,7 +18,7 @@ At 20 Hz, absolute cycle peak ideal input shaft equivalents per drive are 2.3245
 
 ### Model limits and the next physical gate
 
-Motion is imposed and aerodynamic loads are unvalidated. The work does not establish electrical efficiency, equal lift performance, endurance, hover, full cycle converged airflow, or strength and life qualification. The simple reference storage estimate is 23.7779 Hz dry and 14.3254 Hz with the legacy added inertia hypothesis. The selected multiplier 1.9 at 20 Hz also misses the earlier 16–18 Hz storage target. Material properties, retention, fatigue and assembled frequency need measurement.
+Motion is imposed and aerodynamic loads are unvalidated. The work does not establish electrical efficiency, equal lift performance, endurance, hover, mesh converged airflow for the complete aircraft, or strength and life qualification. The simple reference storage estimate is 23.7779 Hz dry and 14.3254 Hz with the legacy added inertia hypothesis. The selected multiplier 1.9 at 20 Hz also misses the earlier 16–18 Hz storage target. Material properties, retention, fatigue and assembled frequency need measurement.
 
 All ten physical qualification holds remain open. The bench model has 1,096 solids, including the complete enclosure. The proposed sensor and its overload path are not qualified by the rendering. Severe proof through the measurement sensor is prohibited. Neither the exchange models nor the inspection images authorise manufacture, energisation or an unguarded test.
 

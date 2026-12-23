@@ -1,0 +1,33 @@
+{
+  "paper_quasi_steady": {
+    "P_no_spring_W": 2.1441175412305307,
+    "P_best_fixed_W": 1.801762961287994,
+    "fixed_multiplier": 1.6300000000000001,
+    "P_three_settings_W": 1.7981697975755504,
+    "menu_multipliers": [
+      1.3800000000000001,
+      1.635,
+      1.9100000000000001
+    ],
+    "fixed_saving_percent": 15.967155408189793,
+    "three_vs_fixed_percent": 0.19942488494019139
+  },
+  "openfoam_cfd": {
+    "P_no_spring_W": 4.8544689511171093,
+    "P_best_fixed_W": 4.6342932315032286,
+    "fixed_multiplier": 2.185,
+    "P_three_settings_W": 4.63209564765931,
+    "menu_multipliers": [
+      1.835,
+      2.17,
+      2.54
+    ],
+    "fixed_saving_percent": 4.5355263743774525,
+    "three_vs_fixed_percent": 0.047420043017132318
+  },
+  "fit": {
+    "CFD_added_inertia_kgm2": 5.4655019866993051E-6,
+    "CFD_drag_Nm_s2": 1.9737492804344465E-5,
+    "drive_moment_Nm": 0.01
+  }
+}

@@ -1,0 +1,67 @@
+{
+ "coarse, cycle 2, half time step": {
+  "P_no_spring_W": 5.073279559788305,
+  "P_best_fixed_W": 4.827117979350771,
+  "fixed_multiplier": 2.195,
+  "P_three_settings_W": 4.824809237897878,
+  "menu_multipliers": [
+   1.84,
+   2.18,
+   2.5500000000000003
+  ],
+  "fixed_saving_percent": 4.852119374391539,
+  "three_vs_fixed_percent": 0.047828568988128595
+ },
+ "coarse, cycle 4": {
+  "P_no_spring_W": 4.916938702565421,
+  "P_best_fixed_W": 4.694292353218161,
+  "fixed_multiplier": 2.165,
+  "P_three_settings_W": 4.692099955096832,
+  "menu_multipliers": [
+   1.815,
+   2.15,
+   2.5100000000000002
+  ],
+  "fixed_saving_percent": 4.528149786188984,
+  "three_vs_fixed_percent": 0.04670348492092913
+ },
+ "medium, cycle 2": {
+  "P_no_spring_W": 5.056452040608075,
+  "P_best_fixed_W": 4.807052124606768,
+  "fixed_multiplier": 2.195,
+  "P_three_settings_W": 4.8039544222761466,
+  "menu_multipliers": [
+   1.855,
+   2.2,
+   2.57
+  ],
+  "fixed_saving_percent": 4.932310521258598,
+  "three_vs_fixed_percent": 0.06444078928882213
+ },
+ "fine, cycle 2": {
+  "P_no_spring_W": 4.960972907511564,
+  "P_best_fixed_W": 4.715799774971509,
+  "fixed_multiplier": 2.23,
+  "P_three_settings_W": 4.7132910373762185,
+  "menu_multipliers": [
+   1.8800000000000001,
+   2.225,
+   2.6
+  ],
+  "fixed_saving_percent": 4.942037320317361,
+  "three_vs_fixed_percent": 0.05319856047759641
+ },
+ "fine, cycle 3 (published)": {
+  "P_no_spring_W": 4.854468951117109,
+  "P_best_fixed_W": 4.634293231503229,
+  "fixed_multiplier": 2.185,
+  "P_three_settings_W": 4.63209564765931,
+  "menu_multipliers": [
+   1.835,
+   2.17,
+   2.54
+  ],
+  "fixed_saving_percent": 4.5355263743774525,
+  "three_vs_fixed_percent": 0.04742004301713232
+ }
+}

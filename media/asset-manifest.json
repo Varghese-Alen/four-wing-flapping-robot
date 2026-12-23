@@ -1,8 +1,8 @@
 [
   {
     "path": "README.md",
-    "bytes": 3019,
-    "sha256": "2eb4fc525fc3f5332f89ca8b02612d7edf17009f9bdadf3715906046ce332e8d"
+    "bytes": 3383,
+    "sha256": "072075ddc9796244cc67d407099fa0803d7979ce08e4c24d7e2ca146e80e1617"
   },
   {
     "path": "anatomy-dark-1600.webp",
@@ -101,6 +101,176 @@
     "sha256": "2ed9eabefa5e11de07dbe1e5391f8fd6fce6c28cfd6c199456a6955d40b368dd",
     "width": 1200,
     "height": 900
+  },
+  {
+    "path": "cfd-mesh-check-dark-1600.webp",
+    "bytes": 44230,
+    "sha256": "392e27f0fdce7ce123095ab225ae4b260bc68e4718029addf7d14dd868ce50ef",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-mesh-check-dark-800.webp",
+    "bytes": 46282,
+    "sha256": "2e1b151932bf77158992c254a5c44d2d2a122f09e8715c6569c1e0a9cf8176c8",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-mesh-check-dark.svg",
+    "bytes": 57963,
+    "sha256": "486caff4f1f8e82a96d1c5d469d1492ad69ef4eb01aa167947760bd092e99189"
+  },
+  {
+    "path": "cfd-mesh-check-light-1600.webp",
+    "bytes": 44732,
+    "sha256": "07a1e194d0ee6f8bda8f1136efe7db0a51be6e86d3cf26844812af51a3b6869a",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-mesh-check-light-800.webp",
+    "bytes": 43600,
+    "sha256": "51dcc53dfdf9a8d1f3cd7626738da113cbd38690b051dc99dd365e0551eb436e",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-mesh-check-light.svg",
+    "bytes": 57963,
+    "sha256": "df60a8f640a1a717b1a3f079d145de8351b3e6d776ce90c922a727170552b23b"
+  },
+  {
+    "path": "cfd-slice-dark.mp4",
+    "bytes": 1023279,
+    "sha256": "cb4ae3ae9551f18738052cb5df95690c12f29f820c5a7f1ba7fee4a373203850",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-slice-light.mp4",
+    "bytes": 1000290,
+    "sha256": "d190690262bce1124643751e1fecbee0cf4af7ecaa8dc1a6bf6ff86bcf3f529e",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-slice-poster-dark.webp",
+    "bytes": 19892,
+    "sha256": "953ffa7d6992fe20f04df69c99b7e7bc4f6b01c7c9e4a6e831c422d5a74b94aa",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-slice-poster-light.webp",
+    "bytes": 18548,
+    "sha256": "0ef265b65d1e0c802ca793b58ad84d8a44f7c627399ea2a415b5ed4ebaae9c7b",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-spring-dark-1600.webp",
+    "bytes": 15460,
+    "sha256": "b878b3238d223da99d61f77cf38b1bce0a1c5221d6cac3764ea4eda40e77737a",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-spring-dark-800.webp",
+    "bytes": 22428,
+    "sha256": "b20eeb7d2a9abfd92673e8baf12e043a3ad74412117223df32b5823be8399fd9",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-spring-dark.svg",
+    "bytes": 44787,
+    "sha256": "1026a802e6c6c3115167c71e9aed7e07cdd8d300bbd9d98c1d517e22572732f7"
+  },
+  {
+    "path": "cfd-spring-light-1600.webp",
+    "bytes": 15506,
+    "sha256": "0e3183b69d14a358b043f4e5c0f3554b9a58dbb00f8c53b14398b7fa09a55afe",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-spring-light-800.webp",
+    "bytes": 23080,
+    "sha256": "d141b05de60bfc45bd3696235bb12df5ee6861f7b4fcb76b2bc2fecdd08098c8",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-spring-light.svg",
+    "bytes": 44787,
+    "sha256": "061eb19b8a215e9a1c202f0f7dd1ff8b1fd23e93cd0f3dffd6f71eea0382f83b"
+  },
+  {
+    "path": "cfd-torque-dark-1600.webp",
+    "bytes": 33082,
+    "sha256": "adf19126ed97af0c3a6c4fdc5c58c7c08f6fa65351722f4a21ce4061ffe2445a",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-torque-dark-800.webp",
+    "bytes": 37822,
+    "sha256": "a42b726d6e0c381198fa51be0d823f76a1be1efa2839b36a3859844b2dff06a2",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-torque-dark.svg",
+    "bytes": 47755,
+    "sha256": "cacba9c89a8a4d28e72476d16cc6fa27bf2a18712e042ad800c964cd83320930"
+  },
+  {
+    "path": "cfd-torque-light-1600.webp",
+    "bytes": 33928,
+    "sha256": "251e4c2e1458f4fe5c292af96bd6d02988d94bbfd91f87b2108d9b5a2c5943d2",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "cfd-torque-light-800.webp",
+    "bytes": 38904,
+    "sha256": "0375cee435e2ad5071a64c0b98cdbd3e5b98ac65b5d1a38435a07e69ee5c3449",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "cfd-torque-light.svg",
+    "bytes": 47755,
+    "sha256": "5bf4ad9327523cd06922600a4581f3d877bc233a22a28568b2cf9903d3ea3fc5"
+  },
+  {
+    "path": "cfd-wake-dark.mp4",
+    "bytes": 1529570,
+    "sha256": "2e94d3ca6c8a2d3201dfcf188c010e88e08e9f9084267f7c0a4494d1fc30ef14",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-wake-light.mp4",
+    "bytes": 2161384,
+    "sha256": "dd559cde8cc1defd5c93df62415431a74005218cde6ca048dacf745960867eb0",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-wake-poster-dark.webp",
+    "bytes": 32956,
+    "sha256": "40e529c24d9335bb805a6e74a55d1a5ee424d4fe8703a6aabbdbe97091031372",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "path": "cfd-wake-poster-light.webp",
+    "bytes": 42316,
+    "sha256": "8481c88ad78fbde5025f4d5a6e5686410189e0607a77a34af0a1406c7d5e2845",
+    "width": 1280,
+    "height": 844
   },
   {
     "path": "drive-dark-1600.webp",
@@ -300,5 +470,43 @@
     "sha256": "bf6f7d34566c6355812f96bea275548e015e11fb47456ca809144efa6824b5ec",
     "width": 900,
     "height": 300
+  },
+  {
+    "path": "wing-bending-dark-1600.webp",
+    "bytes": 28092,
+    "sha256": "eb72578c969abb09743ba262526dfbd6f84f1e53eef325ed4948bc5d3c6c1396",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "wing-bending-dark-800.webp",
+    "bytes": 35454,
+    "sha256": "1d079ab9ecaad356188ab87499f701f0d5bc7bc8d9b5912a277ed9922644aeee",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "wing-bending-dark.svg",
+    "bytes": 50852,
+    "sha256": "4e715c1eb9e2dcdf04260581074dec110a9c0e1e624621dab252699a23bc85aa"
+  },
+  {
+    "path": "wing-bending-light-1600.webp",
+    "bytes": 28622,
+    "sha256": "1b1aaf90059046516311b6ddb04e0bfd65c1be8a3e180ff701703e4392b86c1b",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "path": "wing-bending-light-800.webp",
+    "bytes": 36188,
+    "sha256": "a2f3a31c3e37a2e9fae98e7dd8764f217ac2f38ac366aa95f72764288e79c04d",
+    "width": 800,
+    "height": 450
+  },
+  {
+    "path": "wing-bending-light.svg",
+    "bytes": 50852,
+    "sha256": "6b199ed8fc8932d365fe95af3c4571ed19a5c040ef271daa80f17440a8fd4d6e"
   }
 ]

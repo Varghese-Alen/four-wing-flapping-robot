@@ -15,7 +15,7 @@ One well chosen fixed spring captured almost all the calculated power benefit. T
 - **A fair numerical comparison.** The same prescribed mission for no spring, a fixed spring and three selectable settings, including the less favourable results.
 - **A way to measure it.** A located fixture, a proposed six axis sensor, a separate sensor removed proof arrangement and an enclosure layout.
 
-This is computer designed and analysed work. Physical testing is the next stage.
+This is computer designed and analysed work. Physical testing has not been done.
 
 ## The result worth keeping
 
@@ -27,7 +27,23 @@ This is computer designed and analysed work. Physical testing is the next stage.
 
 The fixed setting saves roughly **16% versus no spring**. Three settings add just **0.2% versus the best fixed setting**, about **3.6 mW**. That is a small budget for extra hardware, mass and friction. It is not an electrical or endurance result.
 
+These figures use the original assumed air load. A later airflow simulation, below, gives a smaller saving.
+
 The first menu was actually 10.848 mW worse than the fixed setting. The retained evidence includes that comparison, all 1,694 stiffness and frequency samples and all 1,000 conditional scenarios. Nine scenarios favour the fixed setting. [Read the numerical evidence](docs/numerical-evidence.md).
+
+## What the airflow simulation changed
+
+![Vortices shed by one wing in the airflow simulation](media/cfd-wake-poster-light.webp)
+
+I later computed the air load on one rigid wing in OpenFOAM and repeated the comparison with it.
+
+| With simulated air loads | Calculated mean positive mechanical input power |
+| --- | ---: |
+| No spring | 4.85 W |
+| Best fixed setting | 4.63 W |
+| Three selectable settings | 4.63 W |
+
+The air takes about 2.6 times the energy I first assumed. The fixed spring still helps, but saves **4.5% instead of 16%**. Three settings still add almost nothing. An ANSYS check also shows the wing frame would bend heavily under that load, so the rigid wing assumption needs to change before the numbers can be trusted as a design. [Read the method, checks and limits](simulation/README.md), or watch the [vortex](media/cfd-wake-light.mp4) and [wake slice](media/cfd-slice-light.mp4) videos.
 
 ## Explore the work
 
@@ -36,6 +52,7 @@ The first menu was actually 10.848 mW worse than the fixed setting. The retained
 | [Design story](docs/design-story.md) | Choices, interfaces and what changed my judgement |
 | [Technical notes](docs/technical-notes.md) | Exact reference, assumptions, limits and bench qualification |
 | [Exchange models](models/README.md) | Complete aircraft reference and bench assembly in millimetres |
+| [Airflow, spring and bending simulations](simulation/README.md) | OpenFOAM, MATLAB and ANSYS inputs, results and checks |
 | [Numerical readout](analysis/README.md) | Selected original data, working Python checks and regenerated plots |
 | [Media guide](docs/media-specification.md) | Image sizes, palette and authentic prescribed motion |
 | [Scope of this edition](docs/scope.md) | What this curated repository does and does not reproduce |
@@ -44,7 +61,7 @@ The motion clip is [available here](media/motion-light.mp4). Its [poster](media/
 
 ## Next step
 
-I would qualify the bench in stages, measure the bars and fixture, establish sensor and drive limits, then measure torque and energy under controlled motion. The enclosure is not containment rated and its inspection view is not an operating configuration. The models are reference geometry, not authority to build or energise a test.
+The wing frame needs stiffening, or its bending has to be modelled together with the air, before the design is fixed. After that I would qualify the bench in stages, measure the bars and fixture, establish sensor and drive limits, then measure torque and energy under controlled motion. The enclosure is not containment rated and its inspection view is not an operating configuration. The models are reference geometry, not authority to build or energise a test.
 
 ## Reuse
 
