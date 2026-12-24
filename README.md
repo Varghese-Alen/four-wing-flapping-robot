@@ -59,6 +59,18 @@ The air takes about 2.6 times the energy I first assumed. The fixed spring still
 
 The motion clip is [available here](media/motion-light.mp4). Its [poster](media/motion-poster-light.webp) shows the same reference. Six seconds show two prescribed 20 Hz cycles at 60 times slower speed. Spring bars and wiring are omitted from the moving view because a valid deformation sequence is not available.
 
+## Software used
+
+| Software | Version | Used for |
+| --- | --- | --- |
+| PTC Creo | Not recorded | 3D models of the aircraft and the test bench |
+| OpenFOAM (blueCFD-Core 2024-1) | 12 | Airflow around one flapping wing |
+| MATLAB | R2026a | Spring comparison with the simulated air loads |
+| ANSYS Mechanical APDL, Student | 2026 R1 | Wing frame bending and natural frequencies |
+| ParaView | 6.2.0 | Airflow images and video frames, and transferring the wing pressure to ANSYS |
+| Python with NumPy, SciPy and Matplotlib | 3.11 for the simulations, 3.13 for the original study | Original spring study, airflow setup, torque extraction and charts |
+| FFmpeg | 6.1.1 | Turning the frames into videos |
+
 ## Next step
 
 The wing frame needs stiffening, or its bending has to be modelled together with the air, before the design is fixed. After that I would qualify the bench in stages, measure the bars and fixture, establish sensor and drive limits, then measure torque and energy under controlled motion. The enclosure is not containment rated and its inspection view is not an operating configuration. The models are reference geometry, not authority to build or energise a test.
