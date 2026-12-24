@@ -69,6 +69,7 @@ The motion clip is [available here](media/motion-light.mp4). Its [poster](media/
 | ANSYS Mechanical APDL, Student | 2026 R1 | Wing frame bending and natural frequencies |
 | ParaView | 6.2.0 | Airflow images and video frames, and transferring the wing pressure to ANSYS |
 | Python with NumPy, SciPy and Matplotlib | 3.11 for the simulations, 3.13 for the original study | Original spring study, airflow setup, torque extraction and charts |
+| Blender (Cycles) | 5.3 | Pictures of the 3D models |
 | FFmpeg | 6.1.1 | Turning the frames into videos |
 
 ## Next step

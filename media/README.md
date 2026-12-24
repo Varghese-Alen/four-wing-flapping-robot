@@ -2,7 +2,9 @@
 
 Copyright © 2026 Alen Mammen Varghese. Original rendered media and numerical figures: CC-BY-4.0. See `../LICENSES/`, `../LICENSING.md` and the retained third-party credits in `../NOTICE.md`.
 
-Appearance-only refresh: light background `#F2EADC`, dark background `#101211`. Both themes use the same cached geometry, poses and cameras. The dark theme lifts charcoal and plum-bar surface contrast; it does not remove dark parts. Film remains 80% opaque with per-pixel depth ordering. Soft shadows come from the projected geometry, not cut-outs or colour-key replacement. No geometry, scientific values or prescribed motion was changed.
+The aircraft and bench pictures are path traced in Blender 5.3 (Cycles) directly from the two STEP models in `../models`. Light background `#F2EADC`, dark background `#101211`. Both themes use the same geometry, poses and cameras; only the lights, the background and a small lift of the darkest surfaces differ. Colours, metal finish, film transparency and the floor shadow are display choices, not material data. No geometry, scientific value or prescribed motion was changed.
+
+The scripts are `../tools/render/render_model.py` (scene, materials, cameras and rigid motion) and `../tools/render/make_media.py` (images and video). The mesh file they read is written by `../paper/cad-renders/load_step.py`.
 
 ## Files
 
@@ -17,7 +19,7 @@ Each `{theme}` is `light` or `dark`.
 - `cfd-wake-{theme}.mp4`, `cfd-slice-{theme}.mp4` and `cfd-{wake,slice}-poster-{theme}.webp`: 1280 × 844, rendered from the airflow simulation of one rigid wing.
 - `cfd-torque`, `cfd-mesh-check`, `cfd-spring`, `wing-bending`, each `-{theme}-{1600,800}.webp`: 1600 × 900 and 800 × 450, with matching SVG. Drawn by `../simulation/post/make_charts.py`.
 
-The front anatomy image is unlabelled. The refined drive camera uses distance 250 with no depth softness. The bench retains the existing inspection-panel selection, not an operating configuration. The mount view retains only the existing mount and fixed sideplate selection, with the original slight depth softness.
+The front anatomy image is an unlabelled orthographic view. In the drive view the wings run out of the picture. The bench view hides the enclosure panels, seams, doors, latches, guards, cable covers and control box; it is an inspection view, not an operating configuration. The mount view shows the test article, adapters, force sensor and the top of the support column, without the enclosure. The bench retains the existing inspection-panel selection, not an operating configuration. The mount view retains only the existing mount and fixed sideplate selection, with the original slight depth softness.
 
 ## Motion and numerical limits
 
