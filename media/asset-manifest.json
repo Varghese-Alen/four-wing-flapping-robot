@@ -335,8 +335,8 @@
   },
   {
     "path": "motion-dark.mp4",
-    "bytes": 560701,
-    "sha256": "3d6bbb04dfd5e62167c147225d05c64f1d2c85f6b9845c0b19401377174d9b83",
+    "bytes": 835171,
+    "sha256": "4a0463df6bee6aace6dec661d1d2d157275d2a5ae8c08c2a7c5b282bcd11ae2c",
     "width": 1280,
     "height": 960,
     "frames": 360,
@@ -345,8 +345,8 @@
   },
   {
     "path": "motion-light.mp4",
-    "bytes": 619726,
-    "sha256": "0d898c269b41563d6a7db04b92744719ac67d60dd0979718e7b7216dd4b59142",
+    "bytes": 858960,
+    "sha256": "af2db118af101d60b0aef92a0613e2ba40ac5520bb1c8ec92a2e5cd413744c54",
     "width": 1280,
     "height": 960,
     "frames": 360,
@@ -355,15 +355,15 @@
   },
   {
     "path": "motion-poster-dark.webp",
-    "bytes": 70926,
-    "sha256": "988b0ad57cdfd5d756f836f78f3aeadbba151cdbcae88a9dee22abc11135041b",
+    "bytes": 28238,
+    "sha256": "8afa9f6f45f6059776740447d1990bbd19fd342234acec77bfbb059be7567fe4",
     "width": 1280,
     "height": 960
   },
   {
     "path": "motion-poster-light.webp",
-    "bytes": 86296,
-    "sha256": "d251bdb12e16f9c070f0667425a1fa148c043ccf0ac291797106b03e5683003e",
+    "bytes": 31678,
+    "sha256": "9acccd51c6b1016d188bc82297f654c099f4d52eb0acf05fad001549f240b6e6",
     "width": 1280,
     "height": 960
   },

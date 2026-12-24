@@ -1,6 +1,6 @@
 """Studio renders of the STEP models in Blender (Cycles). Copyright (c) 2026 Alen Mammen Varghese. SPDX-License-Identifier: MIT
 blender -b -P tools/render/render_model.py -- MESHES.pkl OUT_DIR VIEW THEME [--samples N] [--scale PERCENT] [--frames A:B]
-MESHES.pkl: tessellated STEP assembly, a list of dict(name, V [mm], F), as written by paper/cad-renders/load_step.py.
+MESHES.pkl: tessellated STEP assembly, a list of dict(name, V [mm], F), the layout used by paper/cad-renders/load_step.py.
 VIEW: hero card anatomy drive bench bench-mount strokes motion.   THEME: light dark.
 Geometry is used as exported. Colours and finishes are display choices, not material specifications.
 Moving parts follow paper/model/inputs/body-motion-map.json and the exact four-bar closure. Torsion bars and wiring are hidden in moved poses,

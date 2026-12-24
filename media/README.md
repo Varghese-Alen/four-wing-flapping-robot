@@ -2,9 +2,9 @@
 
 Copyright © 2026 Alen Mammen Varghese. Original rendered media and numerical figures: CC-BY-4.0. See `../LICENSES/`, `../LICENSING.md` and the retained third-party credits in `../NOTICE.md`.
 
-The aircraft and bench pictures are path traced in Blender 5.3 (Cycles) directly from the two STEP models in `../models`. Light background `#F2EADC`, dark background `#101211`. Both themes use the same geometry, poses and cameras; only the lights, the background and a small lift of the darkest surfaces differ. Colours, metal finish, film transparency and the floor shadow are display choices, not material data. No geometry, scientific value or prescribed motion was changed.
+The aircraft and bench pictures and the motion clip are path traced in Blender 5.3 (Cycles) from the two STEP models in `../models`. Light background `#F2EADC`, dark background `#101211`. Both themes use the same geometry, poses and cameras; only the lights, the background and a small lift of the darkest surfaces differ. Colours, metal finish, film transparency and the floor shadow are display choices, not material data. No geometry, scientific value or prescribed motion was changed.
 
-The scripts are `../tools/render/render_model.py` (scene, materials, cameras and rigid motion) and `../tools/render/make_media.py` (images and video). The mesh file they read is written by `../paper/cad-renders/load_step.py`.
+The scripts are `../tools/render/render_model.py` (scene, materials, cameras and rigid motion) and `../tools/render/make_media.py` (images and video). They read a mesh file made from the STEP models: a Python pickle holding a list of `dict(name, V, F)`, with V in millimetres. The published pictures used meshes converted from STEP with a separate CAD program. `../paper/cad-renders/load_step.py` writes the same layout, but these pictures were not rendered from its output.
 
 ## Files
 

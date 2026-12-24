@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "b14bd99f1889cd82697635109a0607169d58e82300e856d7571852c552df9bea",
-      "bytes": 6074
+      "sha256": "fe286031043f84a4f4e94b90cf181faf8695d699709f6876c0024d14be0a6f94",
+      "bytes": 6090
     },
     {
       "path": "analysis/README.md",
@@ -183,8 +183,8 @@
     },
     {
       "path": "media/README.md",
-      "sha256": "415058de7890bc773e94718bc5b82f48c7a12dbbada395a1067410d48b1b72cf",
-      "bytes": 3936
+      "sha256": "91a43fd51abd359cc7ef66b0886ff84ed4b4a773c76255e9b293e4b27f811ed4",
+      "bytes": 4196
     },
     {
       "path": "media/anatomy-dark-1600.webp",
@@ -208,7 +208,7 @@
     },
     {
       "path": "media/asset-manifest.json",
-      "sha256": "0f97f0215658279df6226801c425e3d76a7188a46f5c2e7d46a38cf2bd92ea8b",
+      "sha256": "6b84504a6fa9be43c546f62751dd61cb6bc29e1906381571ae474ec5162b9f14",
       "bytes": 13767
     },
     {
@@ -438,23 +438,23 @@
     },
     {
       "path": "media/motion-dark.mp4",
-      "sha256": "3d6bbb04dfd5e62167c147225d05c64f1d2c85f6b9845c0b19401377174d9b83",
-      "bytes": 560701
+      "sha256": "4a0463df6bee6aace6dec661d1d2d157275d2a5ae8c08c2a7c5b282bcd11ae2c",
+      "bytes": 835171
     },
     {
       "path": "media/motion-light.mp4",
-      "sha256": "0d898c269b41563d6a7db04b92744719ac67d60dd0979718e7b7216dd4b59142",
-      "bytes": 619726
+      "sha256": "af2db118af101d60b0aef92a0613e2ba40ac5520bb1c8ec92a2e5cd413744c54",
+      "bytes": 858960
     },
     {
       "path": "media/motion-poster-dark.webp",
-      "sha256": "988b0ad57cdfd5d756f836f78f3aeadbba151cdbcae88a9dee22abc11135041b",
-      "bytes": 70926
+      "sha256": "8afa9f6f45f6059776740447d1990bbd19fd342234acec77bfbb059be7567fe4",
+      "bytes": 28238
     },
     {
       "path": "media/motion-poster-light.webp",
-      "sha256": "d251bdb12e16f9c070f0667425a1fa148c043ccf0ac291797106b03e5683003e",
-      "bytes": 86296
+      "sha256": "9acccd51c6b1016d188bc82297f654c099f4d52eb0acf05fad001549f240b6e6",
+      "bytes": 31678
     },
     {
       "path": "media/result-bars-dark-1600.webp",
@@ -788,8 +788,8 @@
     },
     {
       "path": "tools/render/render_model.py",
-      "sha256": "1fc7e3d49b4b5a44a95d31b9e87e7d5e67509d6777c1f2d3702ccde5e0266cd2",
-      "bytes": 14009
+      "sha256": "1dc45806bc0e9a0bcba94a90839b7c50e2d3e49600326473a9e4712030dbe2fc",
+      "bytes": 14014
     },
     {
       "path": "tools/requirements.txt",
