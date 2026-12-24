@@ -6,7 +6,7 @@ The website keeps its existing light and dark themes. The light page is `#F2EADC
 
 The restrained accents are plum `#48252F`, green `#2F4A3A`, bronze `#857861` and muted blue. Plum identifies the torsion bars and selected stiffness comparison; green identifies the fixed setting in the bar chart. Render colours are display choices, not adopted material changes or mass and strength evidence.
 
-The views reuse the actual aircraft and current bench geometry. Diffuse lighting, a soft projected mesh shadow and a 70 mm equivalent perspective are local raster approximations, not path traced photography. Front and stroke views are orthographic. Distal wings are intentionally outside the drive detail frame. The complete aircraft and bench inspection views are not detail crops.
+The views reuse the actual aircraft and current bench geometry. They are path traced in Blender 5.3 (Cycles) from the STEP models, with an 85 mm equivalent lens and soft studio lights. The front view is orthographic. Materials are chosen from the part names for display only. Distal wings are intentionally outside the drive detail frame. The complete aircraft and bench inspection views are not detail crops.
 
 Captions and explanations are live text outside the images. Necessary scientific axes, units, values and colour bars remain inside the charts. No decorative branding is added to the model views.
 
@@ -31,7 +31,7 @@ Every listed asset has a light and dark variant. WebP figures use responsive `sr
 
 Each theme MP4 is H.264, 1280 × 960, 60 frames per second and six seconds, with no audio. It contains two cycles of the exact retained 20 Hz geometric prescription at 60 times slower speed. Each cycle has 60 distinct rendered states; each state is held for three video frames. Fast gear rotation is therefore undersampled. Controls are visible; there is no automatic playback. Motion stops when leaving the article or hiding the tab. Theme changes retain its time and manual playing state where browser policy permits.
 
-The spring bars and wiring are omitted from moving and nonneutral stroke views because no valid deformed sequence is available. The static neutral views retain their authentic geometry. The video does not show solved motor response, wakes, airflow, elastic modes or flight. The stroke strip is ordered left, middle, right for the right front root: approximately +24°, 0°, −24°. Other roots have their prescribed opposite signs. These are root angles, not screen angles. The front projection mainly changes projected span; the perspective clip shows the stroke more clearly.
+The spring bars and wiring are omitted from moving and nonneutral stroke views because no valid deformed sequence is available. The static neutral views retain their authentic geometry. The video does not show solved motor response, wakes, airflow, elastic modes or flight. The stroke strip is ordered left, middle, right for the right front root: approximately +24°, 0°, −24°. Other roots have their prescribed opposite signs. These are root angles, not screen angles. The strip uses one fixed perspective camera, so the three poses can be compared directly.
 
 ## Airflow videos
 
