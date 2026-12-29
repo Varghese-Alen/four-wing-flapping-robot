@@ -15,7 +15,7 @@ One well chosen fixed spring captured almost all the calculated power benefit. T
 - **A fair numerical comparison.** The same prescribed mission for no spring, a fixed spring and three selectable settings, including the less favourable results.
 - **A way to measure it.** A located fixture, a proposed six axis sensor, a separate sensor removed proof arrangement and an enclosure layout.
 
-This is computer designed and analysed work. Physical testing has not been done.
+**Status: designed and simulated, bench test is next.** Every number below is calculated or simulated.
 
 ## The result worth keeping
 
