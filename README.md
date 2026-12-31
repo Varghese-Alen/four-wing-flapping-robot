@@ -2,6 +2,8 @@
 
 **A compact mechanism, a fair spring comparison, and a bench designed to turn the remaining questions into measurements.**
 
+**[Project page](https://varghese-alen.github.io/#/project/four-wing-flapping-robot) · [Design story](docs/design-story.md) · [Research paper](https://varghese-alen.github.io/#/research/single-elastic-element) · [Download](https://github.com/Varghese-Alen/four-wing-flapping-robot/archive/refs/heads/main.zip)**
+
 ![Four wing reference aircraft, shown from above and in front](media/hero-light-1600.webp)
 
 I designed the transmission and its interfaces around four wings and two independent drives. The useful question became whether selectable springs offered enough extra benefit to justify their complexity.
@@ -80,7 +82,7 @@ The wing frame needs stiffening, or its bending has to be modelled together with
 
 Copyright © 2026 Alen Mammen Varghese. Original software: [MIT](LICENSES/MIT.txt). Hardware: [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt). Original documents, data and media: [CC-BY-4.0](LICENSES/CC-BY-4.0.txt). See [LICENSING.md](LICENSING.md) and [NOTICE.md](NOTICE.md) for the allocation and retained third party notices.
 
-[My portfolio](https://varghese-alen.github.io/)
+Designed by [Alen Mammen Varghese](https://varghese-alen.github.io).
 
 ## Paper
 
